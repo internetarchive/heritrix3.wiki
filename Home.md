@@ -93,4 +93,4 @@ Heritrix source code commits: https://lists.sourceforge.net/lists/listinfo/archi
 As of October 2011, immediately following the 3.1.0 release, the Heritrix 3 source repository is hosted at github: https://github.com/internetarchive/heritrix3
 
 Older source code can be found in sourceforge svn: http://sourceforge.net/scm/?type=svn&group_id=73833
-Heritrix JIRA bug/feature/issue tracking: http://webarchive.jira.com/browse/HER
+Heritrix JIRA bug/feature/issue tracking: http://webarchive.jira.com/browse/HER [Note to the public: this site does not allow creation of an account with @gmail address :{]
