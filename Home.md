@@ -66,7 +66,7 @@ Heritrix JIRA: http://webarchive.jira.com/browse/HER
 
 Heritrix release 1.14.4 is now available at Sourceforge: https://sourceforge.net/projects/archive-crawler/files/
 
-This is a 'micro' release with small bug fixes and improvements. Online release notes for 1.14.4 with a list of issues addressed are available at: [Release Notes - 1.14.4] (https://webarchive.jira.com/wiki/display/Heritrix/Release+Notes+-+1.14.4)
+This is a 'micro' release with small bug fixes and improvements. Online release notes for 1.14.4 with a list of issues addressed are available at: [Release Notes - 1.14.4](https://webarchive.jira.com/wiki/display/Heritrix/Release+Notes+-+1.14.4)
 
 Project bug/issue tracking For Heritrix is in a JIRA-based system: http://webteam.archive.org/jira/browse/HER
 
@@ -80,23 +80,23 @@ For starting with Heritrix3, the Heritrix 3.0 and 3.1 User Guide provides gettin
 
 Javadoc API documentation, which also serves as the canonical documentation for crawl operators on configuration of built-in modules:
 
-* [Heritrix 3.2.0 javadoc] (http://builds.archive.org/javadoc/heritrix-3.2.0)
-* [Heritrix 3.x development snapshot javadoc] (http://builds.archive.org:8080/javadoc/heritrix-3.x-snapshot)
+* [Heritrix 3.2.0 javadoc](http://builds.archive.org/javadoc/heritrix-3.2.0)
+* [Heritrix 3.x development snapshot javadoc](http://builds.archive.org:8080/javadoc/heritrix-3.x-snapshot)
 
-* [Heritrix 1.14.4 javadoc] (http://builds.archive.org:8080/javadoc/heritrix-1.14.4)
-* [Heritrix 1.x development snapshot javadoc] (http://builds.archive.org:8080/javadoc/heritrix-1.x-snapshot)
+* [Heritrix 1.14.4 javadoc](http://builds.archive.org:8080/javadoc/heritrix-1.14.4)
+* [Heritrix 1.x development snapshot javadoc](http://builds.archive.org:8080/javadoc/heritrix-1.x-snapshot)
 
 The 1.x-based Heritrix User Manual covers getting started with Heritrix and many advanced topics. This User Manual is generally focused on Heritrix 1.X versions, not fully updated for 1.12/1.14 or the larger changes in 2.0/3.0, but provides a reasonable basis for getting started with Heritrix, especially 1.14.4.
 
 There is a FAQ from the 1.x era: http://archive-crawler.sourceforge.net/faq.html
 
-The [Knowledge Base] (https://webarchive.jira.com/wiki/display/Heritrix/Knowledge+Base) contains topical articles documenting parts of the crawler and common problems or usage scenarios.
+The [Knowledge Base](https://webarchive.jira.com/wiki/display/Heritrix/Knowledge+Base) contains topical articles documenting parts of the crawler and common problems or usage scenarios.
 
-For developers, the 1.x-based [Heritrix Developer Manual] (http://crawler.archive.org/articles/developer_manual/index.html) provides a guide to extending and customizing Heritrix code for your own purposes, though of course the source code itself, which is fairly well-commented, is the best guide.
+For developers, the 1.x-based [Heritrix Developer Manual](http://crawler.archive.org/articles/developer_manual/index.html) provides a guide to extending and customizing Heritrix code for your own purposes, though of course the source code itself, which is fairly well-commented, is the best guide.
 
-For future documentation improvements, we have a [Documentation Wishlist] (https://webarchive.jira.com/wiki/display/Heritrix/Documentation+Wishlist).
+For future documentation improvements, we have a [Documentation Wishlist](https://webarchive.jira.com/wiki/display/Heritrix/Documentation+Wishlist).
 
-[An Introduction to Heritrix] (https://webarchive.jira.com/wiki/download/attachments/5441/Mohr-et-al-2004.pdf) provides more detailed information on the structure and design of Heritrix.
+[An Introduction to Heritrix](https://webarchive.jira.com/wiki/download/attachments/5441/Mohr-et-al-2004.pdf) provides more detailed information on the structure and design of Heritrix.
 
 Some very-old info can still be gleaned from the old wiki (http://web.archive.org/web/*/http://crawler.archive.org/cgi-bin/wiki.pl?HomePage).
 
