@@ -18,13 +18,13 @@ If you notice our crawler behaving poorly – The Internet Archive uses archive.
 
 # Downloads
 
-['Master'](#master-builds) builds: [https://builds.archive.org/](https://builds.archive.org/job/Heritrix-3/org.archive.heritrix$heritrix/)
+Heritrix 3.x [latest stable](#master-builds) development snapshot: https://builds.archive.org/job/Heritrix-3/lastStableBuild/org.archive.heritrix$heritrix/
 
 Heritrix [3.3.0-LBS-2016-02](#heritrix-330-lbs-2016-02-may-2016): https://sbforge.org/nexus/index.html#view-repositories;thirdparty~browsestorage
 
 Heritrix 3.2.0: http://builds.archive.org/maven2/org/archive/heritrix/heritrix/3.2.0/
 
-Heritrix 3.x latest stable development snapshot: https://builds.archive.org/job/Heritrix-3/lastStableBuild/org.archive.heritrix$heritrix/
+
 
 Heritrix 1.14.4: http://sourceforge.net/projects/archive-crawler/files/archive-crawler%20%28heritrix%201.x%29/1.14.4/
 
@@ -38,7 +38,7 @@ For more details see https://raw.github.com/internetarchive/heritrix3/master/dis
 
 ## 'Master' builds
 
-The latest builds of Heritrix can be downloaded from [https://builds.archive.org/](https://builds.archive.org/job/Heritrix-3/org.archive.heritrix$heritrix/).
+The latest stable builds of Heritrix can be downloaded from [https://builds.archive.org/](https://builds.archive.org/job/Heritrix-3/lastStableBuild/org.archive.heritrix$heritrix/).
 
 This represents the most up-to-date version of Heritrix and may include fixes for significant issues.
 
