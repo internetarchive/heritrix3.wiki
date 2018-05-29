@@ -32,6 +32,20 @@ For more details see https://raw.github.com/internetarchive/heritrix3/master/dis
 
 # Latest Releases
 
+## 'Master' builds
+
+The latest builds of Heritrix can be downloaded from [https://builds.archive.org/](https://builds.archive.org/job/Heritrix-3/org.archive.heritrix$heritrix/).
+
+This represents the most up-to-date version of Heritrix and may include fixes for significant issues.
+
+## Heritrix 3.3.0-LBS-2016-02 (May 2016)
+
+A 3rd party build of Heritrix. This release uses Heritrix 3.3.0 master from May 2016. It was tested by several institutions and found to be very stable. It addresses many serious issues in 3.2.0. [Blog post about this release](https://kris-sigur.blogspot.is/2016/05/LBS-2016-02.html).
+
+Binary (-dist) and source (-src) distributions are available at: https://sbforge.org/nexus/index.html#view-repositories;thirdparty~browsestorage
+
+Source fork can be found here: https://github.com/Landsbokasafn/heritrix3/tree/LBS-2016-02
+
 ## Heritrix 3.2.0 (Jan 2014)
 
 Heritrix 3.2.0 final release is now available. See the following Release Notes page on the project wiki for full details: [Release Notes - Heritrix 3.2.0](https://webarchive.jira.com/wiki/display/Heritrix/Release+Notes+-+Heritrix+3.2.0)
