@@ -18,6 +18,10 @@ If you notice our crawler behaving poorly – The Internet Archive uses archive.
 
 # Downloads
 
+['Master'](#master-builds) builds: [https://builds.archive.org/](https://builds.archive.org/job/Heritrix-3/org.archive.heritrix$heritrix/)
+
+[Heritrix 3.3.0-LBS-2016-02](#heritrix-330-lbs-2016-02-may-2016): https://sbforge.org/nexus/index.html#view-repositories;thirdparty~browsestorage
+
 Heritrix 3.2.0: http://builds.archive.org/maven2/org/archive/heritrix/heritrix/3.2.0/
 
 Heritrix 3.x latest stable development snapshot: https://builds.archive.org/job/Heritrix-3/lastStableBuild/org.archive.heritrix$heritrix/
