@@ -208,5 +208,3 @@
             Analysis](Internet%20Archive%20Crawler%20Requirements%20Analysis)
     -   [Users of Heritrix](Users%20of%20Heritrix)
     -   [How To Crawl](How%20To%20Crawl)
-
--   [CostUriPrecedencePolicy](CostUriPrecedencePolicy)
