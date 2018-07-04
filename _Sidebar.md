@@ -93,7 +93,7 @@
 - [Heritrix3 on Mac OS X](Heritrix3%20on%20Mac%20OS%20X)
 - [Heritrix3 on Windows](Heritrix3%20on%20Windows)
 
-**[API Guide](Heritrix%203.x%20API%20Guide)**
+**[API Guide](https://heritrix.readthedocs.io/en/latest/api.html)**
 
 **[Knowledge Base](Knowledge%20Base)**
 
