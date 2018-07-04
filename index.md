@@ -3,7 +3,7 @@
 
 ## Available Pages:
 
--   [Heritrix](Heritrix)
+-   [Home](Wiki home)
     -   [FAQs](FAQs)
         -   [unexpected offsite content](unexpected%20offsite%20content)
         -   [crawl rate considerations](crawl%20rate%20considerations)
