@@ -154,7 +154,75 @@
                 (plan)](Conversion%20Tool%20From%201.x%20Settings%20(plan))
         -   [Spring Crawl Configuration](Spring%20Crawl%20Configuration)
     -   [Development](Development)
+        -   [Post-H3.1 Priorities](Post-H3.1%20Priorities)
         -   [Build Box](Build%20Box)
+        -   [Heritrix wiki alpha-sorted
+            pagetree](Heritrix%20wiki%20alpha-sorted%20pagetree)
+        -   [Heritrix2](Heritrix2)
+            -   [2.0.0-alpha-2 Release
+                Notes](2.0.0-alpha-2%20Release%20Notes)
+            -   [2.0.0-RC1 Release Notes](2.0.0-RC1%20Release%20Notes)
+            -   [Setting up the new Heritrix in
+                Eclipse](Setting%20up%20the%20new%20Heritrix%20in%20Eclipse)
+            -   [2.0.0 Release Notes](2.0.0%20Release%20Notes)
+            -   [2.0 Tutorial](2.0%20Tutorial)
+                -   [About this Tutorial](About%20this%20Tutorial)
+                -   [Changes Since 1.x](Changes%20Since%201.x)
+                -   [Configuring a Crawl](Configuring%20a%20Crawl)
+                -   [Downloading Heritrix](Downloading%20Heritrix)
+                -   [Installing Heritrix](Installing%20Heritrix)
+                -   [Known Issues in the Alpha
+                    Versions](Known%20Issues%20in%20the%20Alpha%20Versions)
+                -   [Running Heritrix](Running%20Heritrix)
+                -   [Using the Web User
+                    Interface](Using%20the%20Web%20User%20Interface)
+                    -   [Adding Seeds to a
+                        Profile](Adding%20Seeds%20to%20a%20Profile)
+                    -   [Associating SURTs with the
+                        Sheet](Associating%20SURTs%20with%20the%20Sheet)
+                    -   [Create a Sheet of
+                        Overrides](Create%20a%20Sheet%20of%20Overrides)
+                    -   [Launching and Monitoring the
+                        Crawl](Launching%20and%20Monitoring%20the%20Crawl)
+                    -   [Setting Operator
+                        Information](Setting%20Operator%20Information)
+                    -   [The Engine Screen](The%20Engine%20Screen)
+                    -   [The Home Screen](The%20Home%20Screen)
+            -   [2.0.2 Release Notes](2.0.2%20Release%20Notes)
+            -   [Bundled Libraries](Bundled%20Libraries)
+            -   [HOWTO Launch Heritrix](HOWTO%20Launch%20Heritrix)
+            -   [Heritrix 2.0.0 First
+                Impressions](Heritrix%202.0.0%20First%20Impressions)
+                -   [Aaron Binns's first
+                    impressions](Aaron%20Binns's%20first%20impressions)
+            -   [Moving to 2.x - for Crawl
+                Operators](Moving%20to%202.x%20-%20for%20Crawl%20Operators)
+            -   [Moving to 2.x - for
+                Developers](Moving%20to%202.x%20-%20for%20Developers)
+            -   [Precedence Feature Notes](Precedence%20Feature%20Notes)
+            -   [2.0.0-alpha-1 Release
+                Notes](2.0.0-alpha-1%20Release%20Notes)
+            -   [1.x UI features](1.x%20UI%20features)
+            -   [2.0.0-beta Release Notes](2.0.0-beta%20Release%20Notes)
+            -   [Development and code
+                questions](Development%20and%20code%20questions)
+            -   [2.0.1 Release Notes](2.0.1%20Release%20Notes)
+            -   [Offline PageRank Analysis
+                Notes](Offline%20PageRank%20Analysis%20Notes)
+            -   [2.x WebUI Documentation](2.x%20WebUI%20Documentation)
+                -   [page\_about\_crawler](page_about_crawler)
+                -   [page\_copy](page_copy)
+                -   [page\_delete\_uris](page_delete_uris)
+                -   [page\_frontier\_import](page_frontier_import)
+                -   [page\_home](page_home)
+                -   [page\_job\_console](page_job_console)
+                -   [page\_uri\_list](page_uri_list)
+            -   [Settings Refactoring](Settings%20Refactoring)
+                -   [Merge Progress](Merge%20Progress)
+                -   [Running the pjack\_settings
+                    Heritrix](Running%20the%20pjack_settings%20Heritrix)
+            -   [Heritrix 2 Web Services](Heritrix%202%20Web%20Services)
+                -   [Draft REST API](Draft%20REST%20API)
         -   [Potential
             Cleanup-Refactorings](Potential%20Cleanup-Refactorings)
         -   [Future Directions
@@ -163,6 +231,7 @@
         -   [Documentation Wishlist](Documentation%20Wishlist)
         -   [Web Spam Detection for
             Heritrix](Web%20Spam%20Detection%20for%20Heritrix)
+        -   [Community Calls](Community%20Calls)
         -   [Style Guide](Style%20Guide)
             -   [Commit best practices](Commit%20best%20practices)
             -   [Issue best practices](Issue%20best%20practices)
@@ -207,6 +276,7 @@
         -   [Internet Archive Crawler Requirements
             Analysis](Internet%20Archive%20Crawler%20Requirements%20Analysis)
     -   [Users of Heritrix](Users%20of%20Heritrix)
+        -   [Expert User Summit, San Francisco, February
+            2010](Expert%20User%20Summit,%20San%20Francisco,%20February%202010)
+    -   [Heritrix Primer](Heritrix%20Primer)
     -   [How To Crawl](How%20To%20Crawl)
-
--   [CostUriPrecedencePolicy](CostUriPrecedencePolicy)
