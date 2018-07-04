@@ -9,16 +9,16 @@ See [Recovery of Frontier State and
 frontier.recover.gz](https://webarchive.jira.com/wiki/display/Heritrix/Recovery+of+Frontier+State+and+frontier.recover.gz). 
 To base a new job on an existing job, use the "copy" button on the job
 page of the parent job.
-![](attachments/5735651/5865660.png){.image-center}  
+![](attachments/5735651/5865660.png)  
 **2. Based on a profile**  
 This option allows a new job to be created based on an existing
 profile.  To create a job based on a profile, use the "copy" button on
-the profile page. ![](attachments/5735651/5865661.png){.image-center}  
+the profile page. ![](attachments/5735651/5865661.png)  
 **3. With defaults**  
 This option creates a crawl job based on the default profile.  To create
 a job from the default profile, enter a job name on the Main Console
 screen and click the "create" button.
-![](attachments/5735651/5865663.png){.image-center}
+![](attachments/5735651/5865663.png)
 
 **Note**
 
@@ -31,14 +31,14 @@ screen and click the "create" button.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [copyjob.png](attachments/5735651/5865605.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [createnewjob.png](attachments/5735651/5865660.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [createjobbasedonprofile.png](attachments/5735651/5865661.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [mainconsolenewjob.png](attachments/5735651/5865662.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [createnewjobdefault.png](attachments/5735651/5865663.png) (image/png)  

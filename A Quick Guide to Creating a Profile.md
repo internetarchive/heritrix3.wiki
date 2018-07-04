@@ -8,7 +8,7 @@ profile to" text box.  Select the "as profile" checkbox and then click
 "copy."  A new profile will be created.  At this point you can configure
 the profile the same way that a job is configured, by editing the
 crawler-beans.cxml file.
-![](attachments/5735643/5865604.png){.image-center}
+![](attachments/5735643/5865604.png)
 
 **Note**
 
@@ -17,7 +17,7 @@ crawler-beans.cxml file.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [makeprofile.png](attachments/5735643/5865638.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [makeprofile.png](attachments/5735643/5865604.png) (image/png)  

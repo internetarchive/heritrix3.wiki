@@ -10,11 +10,11 @@ the running crawls.
 Once a crawl job has been created and properly configured it can be
 run.  To start a crawl the user must go to the job page by clicking the
 specific job in the WUI. 
-![](attachments/5735668/5865608.png){.image-center}
+![](attachments/5735668/5865608.png)
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [job.png](attachments/5735668/5865658.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [job.png](attachments/5735668/5865608.png) (image/png)  

@@ -63,6 +63,6 @@ The job will now begin running from the chosen checkpoint.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [checkpointuidropdown.png](attachments/5735739/15564808.png)
 (image/png)  

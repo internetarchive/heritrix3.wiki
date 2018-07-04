@@ -178,5 +178,5 @@ Heritrix JIRA bug/feature/issue tracking:
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [heritrix-logo.gif](attachments/2800/16416894.gif) (image/gif)  

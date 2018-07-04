@@ -95,47 +95,47 @@ All](/wiki/download/all_attachments?pageId=5441 "Download all the latest version
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [crawler-requirements-2003-03.htm](attachments/5441/90997065.htm)
 (text/html)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [Mohr-et-al-2004.pdf](attachments/5441/560.pdf) (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [1998-Cho-efficient.pdf](attachments/5441/786450.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [1999-Heydon-javalimits.pdf](attachments/5441/786451.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [1999-Hirai-webbase.pdf](attachments/5441/786452.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [1999-Mercator.pdf](attachments/5441/786453.pdf) (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [2000-Broder-webgraph.pdf](attachments/5441/786454.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [2000-Cho-incremental.pdf](attachments/5441/786455.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [2001-Abiteboul-crawlorder.pdf](attachments/5441/786456.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [2001-Arasu-search.pdf](attachments/5441/786457.pdf) (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [2001-Najork-breadthfirst.pdf](attachments/5441/786458.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [2001-Najork-highperf.pdf](attachments/5441/786459.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [2002-Guillaume-webgraph.pdf](attachments/5441/786460.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [2008-IRLBot.pdf](attachments/5441/786461.pdf) (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [2008-Olston-recrawl.pdf](attachments/5441/786462.pdf)
 (application/pdf)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [2002-Shkapenyuk-polybot.pdf](attachments/5441/786463.pdf)
 (application/pdf)  

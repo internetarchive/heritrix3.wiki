@@ -8,5 +8,5 @@ selecting the "I'm sure" checkbox.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [heritrixexit.png](attachments/15368299/15564802.png) (image/png)  

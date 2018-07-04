@@ -29,28 +29,28 @@ login to Heritrix for the first time.
 1.  Click on the "I Understand the Risks" link. A button allowing you to
     add a security exception will be displayed. Click on the "Add
     Exception" button.
-    ![](attachments/5735602/5865643.png){.image-center}  
-    ![](attachments/5735602/5865644.png){.image-center}
+    ![](attachments/5735602/5865643.png)  
+    ![](attachments/5735602/5865644.png)
 2.  A dialog will appear allowing you to confirm the exception by
     clicking "Confirm Security Exception".  
-    ![](attachments/5735602/5865591.png){.image-center}
+    ![](attachments/5735602/5865591.png)
 3.  After confirming the exception you will be prompted for the WUI
     username and password.  
-    ![](attachments/5735602/5865592.png){.image-center}
+    ![](attachments/5735602/5865592.png)
 4.  After entering the admin username and password, access will be
     granted to the WUI.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [untrustedcon1.png](attachments/5735602/5865589.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [untrustedcon2.png](attachments/5735602/5865590.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [untrustedcon3.png](attachments/5735602/5865591.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [login.png](attachments/5735602/5865592.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [untrust1.png](attachments/5735602/5865643.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [untrust2.png](attachments/5735602/5865644.png) (image/png)  

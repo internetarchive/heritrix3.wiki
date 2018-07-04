@@ -49,7 +49,7 @@ choose ~/workspace/heritrix3
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [Screenshot.png](attachments/458853/12714188.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [Screenshot-1.png](attachments/458853/12714189.png) (image/png)  

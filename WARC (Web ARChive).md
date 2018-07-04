@@ -26,9 +26,9 @@ files which conform to this standard as described at
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [IAH-20080430204825-00000-blackbook.arc.gz](attachments/4817/90997166.gz)
 (application/gzip)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [IAH-20080430204825-00000-blackbook.warc.gz](attachments/4817/90996920.gz)
 (application/gzip)  

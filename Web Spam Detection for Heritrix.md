@@ -865,10 +865,10 @@ project.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [testcases.tar.gz](attachments/5484/90997143.gz) (application/x-gzip)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [profile-js-cache-rule-spamdetection.tar.gz](attachments/5484/90996971.gz)
 (application/x-gzip)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [project-report.pdf](attachments/5484/90997118.pdf) (application/pdf)  

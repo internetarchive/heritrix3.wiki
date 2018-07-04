@@ -377,9 +377,9 @@ Log Files
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Screen Shot
+![](images/icons/bullet_blue.gif) [Screen Shot
 2016-06-10 at 10.57.46 AM.png](attachments/145326115/145326119.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Screen Shot
+![](images/icons/bullet_blue.gif) [Screen Shot
 2016-06-10 at 11.08.21 AM.png](attachments/145326115/145326122.png)
 (image/png)  

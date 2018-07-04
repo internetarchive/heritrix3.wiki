@@ -16,10 +16,10 @@ up of zero or more individual processors.  For example, the FetchChain
 might comprise the `extractorCss` and `extractorJs` processors.  Within
 a processing step, the order in which the processors are run is the
 order in which they are listed in the `crawler-beans.cxml` file.
-![](attachments/5735694/5865609.png){.image-center}
+![](attachments/5735694/5865609.png)
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [HeritrixProcessorChains.png](attachments/5735694/5865609.png)
 (image/png)  

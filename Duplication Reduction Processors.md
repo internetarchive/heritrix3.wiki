@@ -351,9 +351,9 @@ extractable copy of the unchanged content is available to the crawler.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [crawler-beans.cxml](attachments/5735743/92766372.cxml)
 (application/octet-stream)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [crawler-beans.cxml](attachments/5735743/92766371.cxml)
 (application/x-upload-data)  
