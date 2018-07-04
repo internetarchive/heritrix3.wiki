@@ -1,5 +1,3 @@
-# Force speculative embed URIs into single queue.
-
 Use of the following setting will send speculative embeds ('X' hoppath
 found via extraction from javascript) into a single, separate queue.
 

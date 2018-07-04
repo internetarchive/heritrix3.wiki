@@ -1,5 +1,3 @@
-# Continuous Recrawling Phase B Design Notes
-
 # Phase B Design Notes: URI History and Queue Updates
 
 General idea: expand core capabilities of default Frontier so that it

@@ -1,5 +1,3 @@
-# Checkpointing
-
 Checkpointing a crawl job writes a representation of the current state
 of the job to a directory under the `checkpointsPath`.  The directory is
 named after the checkpoint.  Checkpointed state includes serialization

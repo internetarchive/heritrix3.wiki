@@ -1,5 +1,3 @@
-# Web-based User Interface
-
 After Heritrix has been launched, the Web-based user interface (WUI)
 becomes accessible.
 

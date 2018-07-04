@@ -1,5 +1,3 @@
-# Deduping (Duplication Reduction)
-
 Starting in release *1.12.0*, a number of Processors can cooperate to
 carry forward URI content history between crawls (see
 [org.archive.crawler.processor.recrawl](http://crawler.archive.org/apidocs/org/archive/crawler/processor/recrawl/package-summary.html)

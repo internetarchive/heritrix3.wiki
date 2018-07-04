@@ -1,5 +1,3 @@
-# Exiting Heritrix
-
 To exit Heritrix, send the key combination to the console which will
 force the process to exit (such as Control-C).  To exit a background
 process in which Heritrix is running use the kill command.

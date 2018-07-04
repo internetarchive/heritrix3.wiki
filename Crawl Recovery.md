@@ -1,5 +1,3 @@
-# Crawl Recovery
-
 During normal operation, the Heritrix Frontier keeps a journal. The
 journal is kept in the logs directory. It is named
 `frontier.recovery.gz`. If a crash occurs during a crawl, the

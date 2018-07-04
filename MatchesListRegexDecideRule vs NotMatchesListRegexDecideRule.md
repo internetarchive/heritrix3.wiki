@@ -1,5 +1,3 @@
-# MatchesListRegexDecideRule vs NotMatchesListRegexDecideRule
-
 class *NotMatchesListRegexDecideRule* and *MatchesListRegexDecideRule*
 are used by *DecideRuleSequence* for finding candidates for crawling, I
 found them a little confusing in the beginning , but this is what I have

@@ -1,5 +1,3 @@
-# BeanShell User Notes
-
 Stack suggested that we should add to the documentation, so for now I'm
 recording my (specific) notes on using BeanShell here, and later I can
 turn this into something generic hopefully:

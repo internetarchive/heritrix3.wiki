@@ -1,5 +1,3 @@
-# Logging
-
 To enable text console logging of authentication interactions, set the
 `FetchHTTP` and `PreconditionEnforcer` log levels to fine
 

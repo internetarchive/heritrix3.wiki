@@ -1,5 +1,3 @@
-# Release Notes - Heritrix 3.2.0
-
 # Release Notes - 3.2.0 (Jan 2014)
 
 -   [Release Notes - 3.2.0

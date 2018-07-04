@@ -1,5 +1,3 @@
-# making a busy crawl go faster
-
 # My crawl is busy, but I want to try to make it go even faster. How can I do that?
 
 The following are some indicators that a crawl is 'busy':

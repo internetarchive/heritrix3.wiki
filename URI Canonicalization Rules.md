@@ -1,5 +1,3 @@
-# URI Canonicalization Rules
-
 Heritrix keeps track of duplicate URIs so it does not crawl redundant
 content.  However, URIs can be composed in multiple ways even though the
 page pointed to by the URIs is identical.  For example, the page

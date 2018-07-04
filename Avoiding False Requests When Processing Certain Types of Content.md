@@ -1,5 +1,3 @@
-# Avoiding False Requests When Processing Certain Types of Content
-
 As of Heritrix 3.1, improvements have been made to the crawler's ability
 to determine if a string is a valid URI.  These improvements can provide
 better link extraction from content such as unparsed/uninterpreted

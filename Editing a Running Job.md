@@ -1,5 +1,3 @@
-# Editing a Running Job
-
 The configuration of a job can be edited while it is running.  This is
 done through the [Browse
 Beans](https://webarchive.jira.com/wiki/display/Heritrix/Browse+Beans) or

@@ -1,5 +1,3 @@
-# national or regional domain scope
-
 # I'd like to crawl a nation's or region's web content. How should I set up Heritrix?
 
 this is a complex topic possibly requiring deep meditation, however  

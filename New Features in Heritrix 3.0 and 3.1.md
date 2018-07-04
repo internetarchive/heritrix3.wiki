@@ -1,5 +1,3 @@
-# New Features in Heritrix 3.0 and 3.1
-
 New features in Heritrix 3.0:
 
 1.  Ability to run multiple crawl jobs simultaneously.  The only limit

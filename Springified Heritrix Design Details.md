@@ -1,5 +1,3 @@
-# Springified Heritrix Design Details
-
 ## Use of Spring Core Container / Inversion-of-Control
 
 A crawl configuration is now a collection of beans, specified and

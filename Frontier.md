@@ -1,5 +1,3 @@
-# Frontier
-
 The Frontier is a Spring bean that maintains the internal state of the
 crawl.  The state of the crawl contains information such as previously
 crawled or discovered URIs, as well as other information relevant to the

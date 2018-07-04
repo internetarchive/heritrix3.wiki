@@ -1,5 +1,3 @@
-# HOWTO Ship a Heritrix Release
-
 # Heritrix 1.X
 
 ## Background

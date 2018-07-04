@@ -1,5 +1,3 @@
-# Jobs
-
 A job (sometimes referred to as a crawl job) is a configuration that
 defines the way a crawl is executed.  A job contains information such as
 the seeds to crawl, the operator's email address, and other

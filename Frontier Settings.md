@@ -1,5 +1,3 @@
-# Frontier Settings
-
 ###### Politeness
 
 A combination of several settings control the politeness of the

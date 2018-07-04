@@ -1,5 +1,3 @@
-# Security Considerations
-
 Heritrix is a large and active network application that presents
 security implications, both on the local machine, where it runs, and
 remotely, on machines it contacts.

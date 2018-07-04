@@ -1,5 +1,3 @@
-# Whois Support
-
 As of Heritrix 3.1, an optional fetcher for domain 'whois' data is
 provided. A small set of well-established 'whois' servers are
 preconfigured. The fetcher uses an ad-hoc/intuitive interpretation of a

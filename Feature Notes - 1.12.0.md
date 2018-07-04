@@ -1,5 +1,3 @@
-# Feature Notes - 1.12.0
-
 ## Overview
 
 The key new features of 1.12.0 involve support for strategies to reduce

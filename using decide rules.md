@@ -1,5 +1,3 @@
-# using decide rules
-
 # How can I use `DecideRules` to include/exclude specific material from my crawl?
 
 See also [Configuring Crawl Scope Using

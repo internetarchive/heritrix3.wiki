@@ -1,5 +1,3 @@
-# Main Console Data Elements and Operations
-
 ###### rescan
 
 The "rescan" button causes Heritrix to scan the file system for any

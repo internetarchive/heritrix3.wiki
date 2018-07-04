@@ -1,5 +1,3 @@
-# Creating a Job
-
 You can create a new job using one of three options:
 
 **1. Based on an existing job**

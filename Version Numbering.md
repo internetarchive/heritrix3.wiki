@@ -1,5 +1,3 @@
-# Version Numbering
-
 # Heritrix Version Numbering
 
 This reflects the version numbering convention to be used starting just

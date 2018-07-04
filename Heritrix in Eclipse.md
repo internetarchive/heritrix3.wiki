@@ -1,5 +1,3 @@
-# Heritrix in Eclipse
-
 # Heritrix 3.x in Eclipse on Ubuntu
 
 Specifically Ubuntu 11.04, but should work for other versions from the

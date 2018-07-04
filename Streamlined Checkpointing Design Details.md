@@ -1,5 +1,3 @@
-# Streamlined Checkpointing Design Details
-
 # Goals
 
 ## Avoid full, slow pause

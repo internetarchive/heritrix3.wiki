@@ -1,5 +1,3 @@
-# Glossary
-
 ###### Table of contents
 
 -   [Table of contents](#Glossary-Tableofcontents)

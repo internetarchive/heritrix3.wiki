@@ -1,5 +1,3 @@
-# crawling JavaScript
-
 # Can Heritrix collect websites which make heavy use of Javascript?
 
 Heritrix will collect referenced script files (as in &lt;SCRIPT&gt;

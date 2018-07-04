@@ -1,5 +1,3 @@
-# Avoiding Too Much Dynamic Content
-
 Suppose you want to only crawl pages from a particular host
 (http://www.foo.org/) and you also want to avoid crawling too many pages
 of a dynamically generated calendar.  Let us assume the calendar is

@@ -1,5 +1,3 @@
-# Configuring Crawl Scope Using DecideRules
-
 The crawl scope defines the set of possible URIs that can be captured by
 a crawl.  These URIs are determined by DecideRules, which work in
 combination to limit or expand the set of crawled URIs.  Each

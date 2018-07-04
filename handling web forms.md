@@ -1,5 +1,3 @@
-# handling web forms
-
 # How does Heritrix handle web forms?
 
 Heritrix does not in general fill out web forms. However, it does

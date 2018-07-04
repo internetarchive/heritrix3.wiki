@@ -1,5 +1,3 @@
-# How-To Feed URLs in bulk to a crawler
-
 If you need to feed a large number of URLs to a crawl, at either the
 start or any other time before the crawl terminates, there are several
 options.

@@ -1,5 +1,3 @@
-# A Quick Guide to Running Your First Crawl Job
-
 The Main Console page is displayed after you have installed Heritrix and
 logged into the WUI. ![](attachments/5735610/5865593.png){.image-center}
 

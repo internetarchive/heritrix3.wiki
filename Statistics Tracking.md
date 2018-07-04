@@ -1,5 +1,3 @@
-# Statistics Tracking
-
 Any number of statistics tracking modules can be attached to a crawl. 
 Currently only one is provided with Heritrix.  The `statisticsTracker`
 Spring bean that comes with Heritrix creates the

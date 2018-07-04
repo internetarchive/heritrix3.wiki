@@ -1,5 +1,3 @@
-# Multiple Machine Crawling
-
 Multi-machine crawls can be performed using the hashCrawlMapper to
 assign URIs to different machines based on their hostnames.
 

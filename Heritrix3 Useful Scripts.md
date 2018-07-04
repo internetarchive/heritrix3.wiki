@@ -1,5 +1,3 @@
-# Heritrix3 Useful Scripts
-
 Heritrix 3 H3 useful scripts to run in the scripting console.
 
 -   [get a list of seeds from the seeds file on

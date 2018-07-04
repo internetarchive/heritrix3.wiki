@@ -1,5 +1,3 @@
-# Frontier Unbundling Design Details
-
 # Initial Analysis
 
 ## Discovered URI chain?

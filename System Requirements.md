@@ -1,5 +1,3 @@
-# System Requirements
-
 ### Heritrix requires the following prerequisites.
 
 <table>

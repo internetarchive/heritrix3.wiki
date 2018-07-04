@@ -1,5 +1,3 @@
-# Browse Beans
-
 The WUI provides a way to view and edit the Spring beans that make up a
 crawl configuration.  It is important to note that changing the crawl
 configuration using the Bean Browser will not update the

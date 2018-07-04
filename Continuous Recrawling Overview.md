@@ -1,5 +1,3 @@
-# Continuous Recrawling Overview
-
 -   [Continuous Recrawling
     Overview](#ContinuousRecrawlingOverview-ContinuousRecrawlingOverview)
     -   [Generic

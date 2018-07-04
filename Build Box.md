@@ -1,5 +1,3 @@
-# Build Box
-
 H1 and H3 builds occur automatically soon after new commits on our
 [Jenkins-based build system](https://builds.archive.org:1443/).
 Following the link to [Heritrix 3 (distribution

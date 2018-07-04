@@ -1,5 +1,3 @@
-# Conversion Tool From 1.x Settings (plan)
-
 -   [Crawl Order](#ConversionToolFrom1.xSettings(plan)-CrawlOrder)
 -   [Settings](#ConversionToolFrom1.xSettings(plan)-Settings)
 -   [Crawl Scope](#ConversionToolFrom1.xSettings(plan)-CrawlScope)

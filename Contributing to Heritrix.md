@@ -1,5 +1,3 @@
-# Contributing to Heritrix
-
 # How can I contribute fixes or features to Heritrix?
 
 ## Small fixes to existing functionality

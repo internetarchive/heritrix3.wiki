@@ -1,5 +1,3 @@
-# Heritrix 3.x API Guide
-
 -   1 [Introduction](#Heritrix3.xAPIGuide-Introduction)
 -   2 [Conventions and
     Assumptions](#Heritrix3.xAPIGuide-ConventionsandAssumptions)

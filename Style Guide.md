@@ -1,5 +1,3 @@
-# Style Guide
-
 This wiki section serves as the coding and interaction/UI-process style
 guide for the Heritrix project and related open source web archiving
 projects.

@@ -1,5 +1,3 @@
-# Only Store Successful HTML Pages
-
 Suppose you want to only capture the first 50 pages encountered from a
 set of seeds and archive only those pages that return a 200 response
 code and a text/html mime type.  Additionally, you only want to look for

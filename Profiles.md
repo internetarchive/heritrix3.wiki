@@ -1,5 +1,3 @@
-# Profiles
-
 A profile is a template for a crawl job.  It contains all the
 configurations of a crawl job, but it is not considered "crawlable." 
 Heritrix will not allow you to directly crawl a profile.  Only jobs

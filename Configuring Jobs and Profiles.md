@@ -1,5 +1,3 @@
-# Configuring Jobs and Profiles
-
 Creating crawl jobs ([Creating a
 Job](https://webarchive.jira.com/wiki/display/Heritrix/Creating+a+Job))
 and profiles ([Creating a

@@ -1,5 +1,3 @@
-# Background Reading
-
 ### Must reads
 
 -   Haydon, A; Najork, M. [Mercator: A Scalable, Extensible Web

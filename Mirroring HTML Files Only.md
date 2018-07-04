@@ -1,5 +1,3 @@
-# Mirroring HTML Files Only
-
 Suppose you only want to crawl URIs that match
 http://foo.org/bar/\*.html.  Also, you would like to save the crawled
 files in a file/directory format instead of saving them in WARC files. 

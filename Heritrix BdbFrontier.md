@@ -1,5 +1,3 @@
-# Heritrix BdbFrontier
-
 The BdbFrontier visits URIs and discovered sites in a generally
 breadth-first manner.  It offers configuration options for controlling
 how it throttles activity against particular hosts.  Other configuration

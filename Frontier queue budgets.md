@@ -1,5 +1,3 @@
-# Frontier queue budgets
-
 (This describes Heritrix 1.14.x behavior, but mostly applies to H2/H3 as
 well.)
 

@@ -1,5 +1,3 @@
-# Reports
-
 Reports are found in the "reports" directory, which exists under the
 directory of a specific job.  The location of specific report files are
 provided in the "Configuration-referenced paths" section of the job

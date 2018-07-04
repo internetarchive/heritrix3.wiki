@@ -1,5 +1,3 @@
-# Release Notes - 3.0.0
-
 # Release Notes - 3.0.0 (Dec 2009)
 
 -   [Release Notes - 3.0.0

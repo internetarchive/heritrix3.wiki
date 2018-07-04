@@ -1,5 +1,3 @@
-# Responsible Crawling
-
 Responsible crawling means following the laws and established
 conventions of web crawling, to minimize the costs the crawling imposes
 on collected sites.

@@ -1,5 +1,3 @@
-# Internet Archive Crawler Requirements Analysis
-
 Internet Archive Crawler Requirements Analysis  
 2003-03-07  
 Michele Kimpton (<michele@archive.org>)  

@@ -1,5 +1,3 @@
-# How To Crawl
-
 -   [Requirements](#HowToCrawl-Requirements)
 -   [Work Area and Files](#HowToCrawl-WorkAreaandFiles)
 -   [Configuration](#HowToCrawl-Configuration)

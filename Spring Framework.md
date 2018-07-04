@@ -1,5 +1,3 @@
-# Spring Framework
-
 The Heritrix software is based on the
 [Spring](http://www.springsource.org/) Java framework.  The Spring
 framework defines a construct called a bean.  A bean is a configurable

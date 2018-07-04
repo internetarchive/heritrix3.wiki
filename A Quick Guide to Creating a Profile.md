@@ -1,5 +1,3 @@
-# A Quick Guide to Creating a Profile
-
 Profiles can be created from either the Heritrix job or profile page. 
 These pages display the details of a job or profile respectively.  To
 create a new profile, choose a job or profile that the new profile will

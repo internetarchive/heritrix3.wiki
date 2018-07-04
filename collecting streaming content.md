@@ -1,5 +1,3 @@
-# collecting streaming content
-
 # Can Heritrix collect streaming audio/video?
 
 Heritrix by default only collects material available by HTTP/HTTPS, DNS,

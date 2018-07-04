@@ -1,5 +1,3 @@
-# Processing Chains
-
 Much of the crawler's work is specified by the sequential application of
 swappable Processor modules.  These Processors are collected into three
 "chains:"

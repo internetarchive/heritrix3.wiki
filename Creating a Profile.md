@@ -1,5 +1,3 @@
-# Creating a Profile
-
 Profiles can be created from existing jobs or other profiles.  From the
 job or profile page, enter the name of the new profile and select the
 "as profile" checkbox.  Then click the "copy" button. 

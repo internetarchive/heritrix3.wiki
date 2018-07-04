@@ -1,5 +1,3 @@
-# Release Notes - 1.12.0
-
 # Release 1.12.0 (released March 16th, 2007)
 
 ## Abstract

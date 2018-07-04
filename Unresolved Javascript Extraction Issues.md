@@ -1,5 +1,3 @@
-# Unresolved Javascript Extraction Issues
-
 Prompted by <https://webarchive.jira.com/browse/LOC-345>
 
 Heritrix

@@ -1,5 +1,3 @@
-# Reloadable
-
 Web pages with information that may change after its initial load should
 be safe and easy to reload – either via the browser's reload button or
 some in-page control.

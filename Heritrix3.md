@@ -1,5 +1,3 @@
-# Heritrix3
-
 Heritrix3 (or 'H3' for short) refers to releases 3.0 and up of Heritrix.
 
 The official [Heritrix 3.0.0 Release](Release%20Notes%20-%203.0.0) is

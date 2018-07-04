@@ -1,5 +1,3 @@
-# Unix Utility Scripts
-
 Heritrix comes bundled with Unix utility scripts.
 
 ###### manifest\_bundle.pl

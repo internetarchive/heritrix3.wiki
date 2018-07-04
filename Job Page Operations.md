@@ -1,5 +1,3 @@
-# Job Page Operations
-
 ###### Edit
 
 This operation allows you to edit the `crawler-beans.cxml` file.  The

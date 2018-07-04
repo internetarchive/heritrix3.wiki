@@ -1,5 +1,3 @@
-# Potential Cleanup-Refactorings
-
 ## org.archive.util org.archive.crawler.util
 
 -   merge small Util classes to fewer larger ones?

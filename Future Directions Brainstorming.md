@@ -1,5 +1,3 @@
-# Future Directions Brainstorming
-
 Some future ideas for future crawler changes.
 
 ## Processor Chains

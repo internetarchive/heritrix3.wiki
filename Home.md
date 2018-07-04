@@ -1,5 +1,3 @@
-# Introduction
-
 This is the public wiki for the Heritrix archival crawler project.
 
 Heritrix is the Internet Archive's open-source, extensible, web-scale, archival-quality web crawler project.

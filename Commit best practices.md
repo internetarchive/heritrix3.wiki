@@ -1,5 +1,3 @@
-# Commit best practices
-
 ## specify issue, files modified, and summary
 
 -   specify related issue number and title

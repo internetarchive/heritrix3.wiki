@@ -1,5 +1,3 @@
-# Running Heritrix 3.0 and 3.1
-
 Heritrix can be run with many command line options.  Enter the following
 command to output the options.
 

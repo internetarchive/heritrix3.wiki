@@ -1,5 +1,3 @@
-# Politeness parameters
-
 Politeness is chiefly achieved by the crawler's "Frontier"
 implementation, which only schedules URIs for processing at a rate which
 should not unduly burden the source servers.

@@ -1,5 +1,3 @@
-# unexpected offsite content
-
 # I asked Heritrix to crawl a specific site; the results include resources from other sites. Why?
 
 If you use one of the default setups, Heritrix assumes you want related

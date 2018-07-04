@@ -1,5 +1,3 @@
-# Credentials
-
 Credentials can be added so that Heritrix can gain access to areas of
 Web sites requiring authentication.  Credentials are configured in the
 Spring configuration file, `crawler-beans.cxml`.  The following example

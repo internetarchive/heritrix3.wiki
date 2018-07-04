@@ -1,5 +1,3 @@
-# Heritrix Configuration
-
 1.  Set the `JAVA_HOME` environment variable. The value should point to
     the JRE 1.6 Java installation.  For example, this variable might be
     set to `/usr/local/java/jre`

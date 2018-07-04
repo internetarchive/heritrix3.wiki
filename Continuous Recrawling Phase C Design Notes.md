@@ -1,5 +1,3 @@
-# Continuous Recrawling Phase C Design Notes
-
 # Phase C Design Notes: Settings & Checkpoint Updates
 
 Stage C is the implementation and testing via realistic crawling of more

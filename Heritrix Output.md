@@ -1,5 +1,3 @@
-# Heritrix Output
-
 In addition to logs, the following files are generated.  Some of the
 information in them is also available in the WUI.
 

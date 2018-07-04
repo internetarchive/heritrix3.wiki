@@ -1,5 +1,3 @@
-# Heritrix
-
 ![](attachments/2800/16416894.gif)
 
 -   [Introduction](#Heritrix-Introduction)

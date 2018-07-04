@@ -1,5 +1,3 @@
-# Continuous Recrawling Phase A Design Notes
-
 # Phase A Design Notes: Settings & Checkpoint Updates
 
 We expect phase A to end in a standalone 2.2 release.

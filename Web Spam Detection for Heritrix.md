@@ -1,7 +1,5 @@
 # Web Spam Detection for Heritrix
 
-# Web Spam Detection for Heritrix
-
 [This
 project](http://code.google.com/soc/2008/intarch/appinfo.html?csaid=F6D044FD6B4943FF)
 is one of the four projects mentored by [Internet

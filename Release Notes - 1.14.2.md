@@ -1,5 +1,3 @@
-# Release Notes - 1.14.2
-
 # Release Notes - 1.14.2 (November 2008)
 
 These are the project wiki Release Notes for the 1.14.2 release.

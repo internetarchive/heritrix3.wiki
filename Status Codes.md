@@ -1,5 +1,3 @@
-# Status Codes
-
 ###### Status codes
 
 Each crawled URI gets a status code.  This code (or number) indicates

@@ -1,5 +1,3 @@
-# HTML Form GET or POST
-
 To use the HTML Form `GET` or `POST` credential, supply a `domain`,
 `http-method`, `login-uri`, and `form-items`.
 

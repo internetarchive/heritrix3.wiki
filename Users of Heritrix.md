@@ -1,5 +1,3 @@
-# Users of Heritrix
-
 If your project, institution, or company uses Heritrix, please feel free
 to add details here.
 

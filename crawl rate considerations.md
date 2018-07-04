@@ -1,5 +1,3 @@
-# crawl rate considerations
-
 # Why isn't Heritrix crawling as fast as I expected?
 
 We are often asked why Heritrix is crawling slower than expected, and

@@ -1,5 +1,3 @@
-# H3 Dev Notes for Crawl Operators
-
 Latest changes, with notes on impact/use, for those operators following
 official test releases and SVN trunk development builds.
 

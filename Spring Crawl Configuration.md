@@ -1,5 +1,3 @@
-# Spring Crawl Configuration
-
 Heritrix3 now makes use of the 'Spring Container' (and its XML-based
 configuration format) to assemble a runnable crawl, choosing from among
 alternate compatible implementations and settings values.

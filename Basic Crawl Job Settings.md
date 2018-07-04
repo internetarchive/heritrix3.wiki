@@ -1,5 +1,3 @@
-# Basic Crawl Job Settings
-
 -   [Crawl Limits](#BasicCrawlJobSettings-CrawlLimits)
 -   [maxToeThreads](#BasicCrawlJobSettings-maxToeThreads)
 -   [metadata.operatorContactUrl](#BasicCrawlJobSettings-metadata.operatorContactUrl)

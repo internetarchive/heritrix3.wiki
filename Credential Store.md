@@ -1,5 +1,3 @@
-# Credential Store
-
 The Credential Store contains the http or form login information.  It
 must be configured in the `crawler-beans.cxml` file.
 

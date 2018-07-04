@@ -1,5 +1,3 @@
-# Logs
-
 Each crawl job has its own set of log files.
 
 Logs are found in the "logs" directory, which exists under the directory

@@ -1,5 +1,3 @@
-# WARC (Web ARChive)
-
 # WARC File Format
 
 The WARC file format is a successor to the [ARC

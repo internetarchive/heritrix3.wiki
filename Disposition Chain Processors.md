@@ -1,5 +1,3 @@
-# Disposition Chain Processors
-
 <table>
 <colgroup>
 <col style="width: 50%" />

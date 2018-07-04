@@ -1,5 +1,3 @@
-# Duplication Reduction Processors
-
 # URL-Agnostic Duplication Reduction
 
 To configure url-agnostic deduplication of identical content, add these

@@ -1,5 +1,3 @@
-# Heritrix3 on Mac OS X
-
 # Using Java 6
 
 -   Download [Java for Mac OS X](http://developer.apple.com/java/)

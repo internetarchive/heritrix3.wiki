@@ -1,5 +1,3 @@
-# Archiving Rich-Media Content
-
 This section of the Heritrix user guide examines the challenges facing
 archivists of rich-media content and offers specific suggestions for
 configuring the Heritrix crawler so that it is optimized to handle these

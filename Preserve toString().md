@@ -1,5 +1,3 @@
-# Preserve toString()
-
 (We are actually really bad in this regard.)
 
 Method toString has a special role in describing objects, including in

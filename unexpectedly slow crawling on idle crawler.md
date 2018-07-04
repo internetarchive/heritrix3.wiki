@@ -1,5 +1,3 @@
-# unexpectedly slow crawling on idle crawler
-
 # Why is crawling slower than expected with a not-very-busy crawling machine?
 
 Heritrix is designed to be a polite crawler. Its default configuration

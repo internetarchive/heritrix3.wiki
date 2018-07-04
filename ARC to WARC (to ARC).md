@@ -1,5 +1,3 @@
-# ARC to WARC (to ARC)
-
 There is some interest in converting material originally stored as ARC
 files into the WARC format.
 

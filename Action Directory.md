@@ -1,5 +1,3 @@
-# Action Directory
-
 Each job directory contains an action directory. By placing files in the
 action directory you can trigger actions in a running crawl job, such as
 the addition of new URIs to the crawl.

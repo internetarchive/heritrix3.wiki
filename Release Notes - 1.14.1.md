@@ -1,5 +1,3 @@
-# Release Notes - 1.14.1
-
 # Release Notes - 1.14.1 (August 2008)
 
 These are the project wiki Release Notes for the 1.14.1 release.

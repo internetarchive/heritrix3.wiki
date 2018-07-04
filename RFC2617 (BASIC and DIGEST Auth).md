@@ -1,5 +1,3 @@
-# RFC2617 (BASIC and DIGEST Auth)
-
 To use the RFC2617 credential, supply a domain, realm, username, and
 password.
 

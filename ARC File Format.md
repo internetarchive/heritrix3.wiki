@@ -1,5 +1,3 @@
-# ARC File Format
-
 Original at: <http://www.archive.org/web/researcher/ArcFileFormat.php>
 
     Authors: Mike Burner and Brewster Kahle

@@ -1,5 +1,3 @@
-# Issue best practices
-
 ## include the revision number when pasting commit comments in issues
 
 this makes it easy to review changes in FishEye, and at some point

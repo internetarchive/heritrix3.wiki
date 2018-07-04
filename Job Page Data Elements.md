@@ -1,5 +1,3 @@
-# Job Page Data Elements
-
 ###### Job name
 
 The name of the job and the number of times the job has been run.

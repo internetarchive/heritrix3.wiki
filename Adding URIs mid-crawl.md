@@ -1,5 +1,3 @@
-# Adding URIs mid-crawl
-
 (This is written for Heritrix 1.14.x; procedures for H2/H3 will vary.)
 
 ### Via Operator Web UI

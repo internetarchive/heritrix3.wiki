@@ -1,5 +1,3 @@
-# Heritrix 3.0 and 3.1 User Guide
-
 Collapse all
 
 [Expand all](#){.plugin_pagetree_expandall}   [Collapse

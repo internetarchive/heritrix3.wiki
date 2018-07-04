@@ -1,5 +1,3 @@
-# Processor Settings
-
 Processors have settings that effect crawls.  Each processor can be
 enabled or disabled.  If disabled, the Processor will not be applied to
 any URI.  The following processors have default settings configured by

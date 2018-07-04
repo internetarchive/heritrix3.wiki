@@ -1,5 +1,3 @@
-# JVM Options
-
 Miscellaneous notes on JVM options of interest to Heritrix operators.
 Eventually any wisdom here will find its way into the launch-script
 defaults; but new/untested/optional things may be discussed here.

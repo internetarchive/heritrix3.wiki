@@ -1,5 +1,3 @@
-# Development Notes
-
 Most development effort is now directed at the Heritrix3 line. General
 information about 3.x development is available at [Heritrix3](Heritrix3)
 . A major theme of the 3.x releases will be enabling adaptive &

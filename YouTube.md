@@ -1,5 +1,3 @@
-# YouTube
-
 ## Heritrix 1:
 
 To capture YouTube videos add the scope rules:

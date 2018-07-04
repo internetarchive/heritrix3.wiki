@@ -1,5 +1,3 @@
-# Introduction
-
 Heritrix is the Internet Archive's open-source, extensible, scalable,
 archival-quality Web crawler.
 

@@ -1,5 +1,3 @@
-# New Settings Web UI
-
 (from some brainstorming of Paul, Michael Magin, Vinay, and Gordon on
 April 27th)
 

@@ -1,5 +1,3 @@
-# crawl manifest
-
 An example crawl manifest file from Heritrix 1.15:
 
 **crawl-manifest.txt**

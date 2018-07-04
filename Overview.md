@@ -1,5 +1,3 @@
-(attempting to give an overview of how H3 works, good enough to understand what it's up to and tweak the odd crawler bean)
-
 Heritrix Jobs
 -------------
 

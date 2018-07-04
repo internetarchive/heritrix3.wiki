@@ -1,5 +1,3 @@
-# Sheets
-
 Sheets provide the ability to replace default settings on a per domain
 basis.  Sheets are collections of overrides.  They contain alternative
 values for object properties that should apply in certain contexts.  The

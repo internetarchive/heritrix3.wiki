@@ -1,5 +1,3 @@
-# Job Page
-
 Heritrix 3.0/3.1 introduces the ability to run multiple jobs
 simultaneously on the same crawler instance.  In Heritrix 1.x, only one
 job could be run at a time.  Other jobs were queued behind the running
