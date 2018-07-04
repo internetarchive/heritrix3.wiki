@@ -26,7 +26,6 @@ screen and click the "create" button.
 
 -   Changes made to a profile or job will **not** change a derived job.
 
-<!-- -->
 
 -   Jobs based on the default profile provided with Heritrix are not
     ready to run *as is*.  The `metadata.operatorContactUrl` needs to be

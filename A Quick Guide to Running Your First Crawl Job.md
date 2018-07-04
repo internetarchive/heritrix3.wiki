@@ -49,7 +49,6 @@ logged into the WUI. ![](attachments/5735610/5865593.png){.image-center}
 -   A job will **not** be modified if the profile or job it was based on
     is changed.
 
-<!-- -->
 
 -   Jobs based on the default profile are not ready to run *as-is*.  The
     `metadata.operatorContactUrl` must be set to a valid value.

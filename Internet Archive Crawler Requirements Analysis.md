@@ -364,13 +364,11 @@ the following aspects of the crawl:
     filter based on hop counts, i.e., based on the number of hops from
     apage allowed by the URL-based tests.
 
-<!-- -->
 
 -   \*Scheduling.\*As mentioned above, scheduling is determined in large
     part by the types of frontiers that are allowed by the crawler.We
     believe the following types of frontiers are necessary:
 
-<!-- -->
 
 -   \*Multiple-priority, breadth-first frontier.\*These frontiers allow
     efficient, disk-based implementations that can scale to very large
@@ -382,14 +380,12 @@ the following aspects of the crawl:
     crawls, wherein frequently-changing pages can be given a higher
     priority than slowly-changing ones.
 
-<!-- -->
 
 -   \*Site-first frontier.\*These frontiers are closer to depth-first
     crawlers, attempting to complete sites as quickly as possible before
     starting on new sites.Like breadth-first frontiers, these are very
     scalable and can support a priority scheme.
 
-<!-- -->
 
 -   \*Dynamically ranked frontier.\*The previous frontiers assign an
     unchanging priority to URLs when they are (re)inserted into the
@@ -414,14 +410,12 @@ policies.
     module should support use of HTTP's if-modified-since header (and
     also support *not* using it).
 
-<!-- -->
 
 -   \*Link extraction.\*The crawler should be able to extract links from
     HTML and from Flash objects.On HTML objects, it should make a "best
     effort" at extracting links from Javascript and other scripting
     languages.
 
-<!-- -->
 
 -   \*Output.\*As mentioned above, output to ARC files, TAR files, and
     ZIP files needs to be supported.There must be a mechanism for

@@ -125,7 +125,6 @@ documentation for crawl operators on configuration of built-in modules:
 -   [Heritrix 3.x development snapshot
     javadoc](http://builds.archive.org:8080/javadoc/heritrix-3.x-snapshot)
 
-<!-- -->
 
 -   [Heritrix 1.14.4
     javadoc](http://builds.archive.org:8080/javadoc/heritrix-1.14.4)

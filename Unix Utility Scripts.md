@@ -21,7 +21,6 @@ compressed tar ball.  The directory structure of the tar ball is:
     configuration, logs and reports
     ```
 
-<!-- -->
 
 -   **manifest-bundle.pl example**
 
