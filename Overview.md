@@ -1,3 +1,7 @@
+Heritrix Jobs
+-------------
+
+At the job level, a Heritrix crawl job has three main pipelines, known as Processor Chains, with the Frontier acting as a buffer between the first two:
 
 * The Candidates Chain:
     * This processing incoming Crawl URIs, deciding whether to keep them (according to the Scope), and priming them to be deposited in the Frontier.
