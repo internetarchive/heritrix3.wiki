@@ -56,7 +56,7 @@ Binary (-dist) and source (-src) distributions are available at: http://builds.a
 
 As always, problem reports, ideas, fix/feature contributions, and other kinds of feedback are all welcome here on the list and on the project wiki and JIRA issue tracker:
 
-Heritrix Wiki: https://webarchive.jira.com/wiki/display/Heritrix
+Heritrix Wiki: https://github.com/internetarchive/heritrix3/wiki
 
 Heritrix JIRA: http://webarchive.jira.com/browse/HER
 
@@ -67,8 +67,6 @@ Heritrix release 1.14.4 is now available at Sourceforge: https://sourceforge.net
 This is a 'micro' release with small bug fixes and improvements. Online release notes for 1.14.4 with a list of issues addressed are available at: [Release Notes - 1.14.4](https://webarchive.jira.com/wiki/display/Heritrix/Release+Notes+-+1.14.4)
 
 Project bug/issue tracking For Heritrix is in a JIRA-based system: http://webteam.archive.org/jira/browse/HER
-
-The project wiki with documentation, project planning, design notes, and more is at: https://webarchive.jira.com/wiki/display/Heritrix
 
 If you register to report/comment on JIRA issues, that same login will work for wiki edits and comments, and we welcome people to 'be bold' in adding/updating/improving project wiki pages.
 
@@ -92,9 +90,9 @@ The [Knowledge Base](https://webarchive.jira.com/wiki/display/Heritrix/Knowledge
 
 For developers, the 1.x-based [Heritrix Developer Manual](http://crawler.archive.org/articles/developer_manual/index.html) provides a guide to extending and customizing Heritrix code for your own purposes, though of course the source code itself, which is fairly well-commented, is the best guide.
 
-For future documentation improvements, we have a [Documentation Wishlist](https://webarchive.jira.com/wiki/display/Heritrix/Documentation+Wishlist).
+For future documentation improvements, we have a [Documentation Wishlist](Documentation Wishlist).
 
-[An Introduction to Heritrix](https://webarchive.jira.com/wiki/download/attachments/5441/Mohr-et-al-2004.pdf) provides more detailed information on the structure and design of Heritrix.
+[An Introduction to Heritrix](attachments/5441/560.pdf) provides more detailed information on the structure and design of Heritrix.
 
 Some very-old info can still be gleaned from the old wiki (http://web.archive.org/web/*/http://crawler.archive.org/cgi-bin/wiki.pl?HomePage).
 
