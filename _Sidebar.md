@@ -1,5 +1,7 @@
 [![Heritrix](https://raw.githubusercontent.com/wiki/ato/heritrix-wiki-conversion/attachments/2800/16416894.gif)](Heritrix)
 
+**[Wiki index](index)**
+
 **[FAQs](FAQs)**
 
 **User Guide**
