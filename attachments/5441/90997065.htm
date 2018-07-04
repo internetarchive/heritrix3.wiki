@@ -1,0 +1,1015 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40"><head>
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="ProgId" content="Word.Document">
+<meta name="Generator" content="Microsoft Word 9">
+<meta name="Originator" content="Microsoft Word 9">
+<link rel="File-List" href="http://f1.grp.yahoofs.com/v1/UKVJSLwapA4U0ojGAYU7q6lVnVDTRXOrZNyCdUTCO9zSPgPboNvKfFEheylmAXmqdrhnLWa7zRVjpnXFciWp/crawler-requirements_files/filelist.xml"><title>Crawler Requirements Document</title><!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>Michelle Kimpton, Raymie Stata</o:Author>
+  <o:LastAuthor>Gordon Mohr</o:LastAuthor>
+  <o:Revision>2</o:Revision>
+  <o:TotalTime>46</o:TotalTime>
+  <o:LastPrinted>2002-12-14T21:17:00Z</o:LastPrinted>
+  <o:Created>2003-03-08T01:20:00Z</o:Created>
+  <o:LastSaved>2003-03-08T01:20:00Z</o:LastSaved>
+  <o:Pages>9</o:Pages>
+  <o:Words>3679</o:Words>
+  <o:Characters>20972</o:Characters>
+  <o:Company>Internet Archive</o:Company>
+  <o:Lines>174</o:Lines>
+  <o:Paragraphs>41</o:Paragraphs>
+  <o:CharactersWithSpaces>25755</o:CharactersWithSpaces>
+  <o:Version>9.2720</o:Version>
+ </o:DocumentProperties>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:View>Normal</w:View>
+  <w:ActiveWritingStyle Lang="EN-US" VendorID="64" DLLVersion="131077"
+   NLCheck="1">1</w:ActiveWritingStyle>
+  <w:DoNotOptimizeForBrowser/>
+ </w:WordDocument>
+</xml><![endif]-->
+
+
+<style>
+<!--
+ /* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-parent:"";
+	margin:0in;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+h1
+	{mso-style-next:"Body Text";
+	margin-top:12.0pt;
+	margin-right:0in;
+	margin-bottom:3.0pt;
+	margin-left:.4in;
+	text-indent:-.4in;
+	mso-pagination:widow-orphan;
+	page-break-after:avoid;
+	mso-outline-level:1;
+	mso-list:l4 level1 lfo5;
+	tab-stops:list .4in;
+	font-size:20.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:Arial;
+	mso-bidi-font-family:"Times New Roman";
+	mso-font-kerning:16.0pt;
+	mso-bidi-font-weight:normal;}
+h2
+	{mso-style-next:"Body Text";
+	margin-top:12.0pt;
+	margin-right:0in;
+	margin-bottom:3.0pt;
+	margin-left:.4in;
+	text-indent:-.4in;
+	mso-pagination:widow-orphan;
+	page-break-after:avoid;
+	mso-outline-level:2;
+	mso-list:l4 level2 lfo5;
+	tab-stops:list .4in;
+	font-size:18.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:Arial;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-font-weight:normal;
+	font-style:italic;
+	mso-bidi-font-style:normal;}
+h3
+	{mso-style-next:"Body Text";
+	margin-top:12.0pt;
+	margin-right:0in;
+	margin-bottom:3.0pt;
+	margin-left:.5in;
+	text-indent:-.5in;
+	mso-pagination:widow-orphan;
+	page-break-after:avoid;
+	mso-outline-level:3;
+	mso-list:l4 level3 lfo5;
+	tab-stops:list .5in;
+	font-size:14.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:Arial;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-font-weight:normal;}
+h4
+	{mso-style-next:"Body Text";
+	margin-top:12.0pt;
+	margin-right:0in;
+	margin-bottom:3.0pt;
+	margin-left:.6in;
+	text-indent:-.6in;
+	mso-pagination:widow-orphan;
+	page-break-after:avoid;
+	mso-outline-level:4;
+	mso-list:l4 level4 lfo5;
+	tab-stops:list .6in;
+	font-size:12.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:Arial;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-font-weight:normal;
+	font-style:italic;
+	mso-bidi-font-style:normal;}
+h5
+	{mso-style-next:"Body Text";
+	margin-top:12.0pt;
+	margin-right:0in;
+	margin-bottom:3.0pt;
+	margin-left:.7in;
+	text-indent:-.7in;
+	mso-pagination:widow-orphan;
+	mso-outline-level:5;
+	mso-list:l4 level5 lfo5;
+	tab-stops:list .7in;
+	font-size:13.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-bidi-font-weight:normal;
+	font-style:italic;
+	mso-bidi-font-style:normal;}
+h6
+	{mso-style-next:Normal;
+	margin-top:12.0pt;
+	margin-right:0in;
+	margin-bottom:3.0pt;
+	margin-left:.8in;
+	text-indent:-.8in;
+	mso-pagination:widow-orphan;
+	mso-outline-level:6;
+	mso-list:l4 level6 lfo5;
+	tab-stops:list .8in;
+	font-size:11.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-bidi-font-weight:normal;}
+p.MsoHeading7, li.MsoHeading7, div.MsoHeading7
+	{mso-style-next:Normal;
+	margin-top:12.0pt;
+	margin-right:0in;
+	margin-bottom:3.0pt;
+	margin-left:.9in;
+	text-indent:-.9in;
+	mso-pagination:widow-orphan;
+	mso-outline-level:7;
+	mso-list:l4 level7 lfo5;
+	tab-stops:list .9in;
+	font-size:12.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+p.MsoHeading8, li.MsoHeading8, div.MsoHeading8
+	{mso-style-next:Normal;
+	margin-top:12.0pt;
+	margin-right:0in;
+	margin-bottom:3.0pt;
+	margin-left:1.0in;
+	text-indent:-1.0in;
+	mso-pagination:widow-orphan;
+	mso-outline-level:8;
+	mso-list:l4 level8 lfo5;
+	tab-stops:list 1.0in;
+	font-size:12.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";
+	font-style:italic;
+	mso-bidi-font-style:normal;}
+p.MsoHeading9, li.MsoHeading9, div.MsoHeading9
+	{mso-style-next:Normal;
+	margin-top:12.0pt;
+	margin-right:0in;
+	margin-bottom:3.0pt;
+	margin-left:1.1in;
+	text-indent:-1.1in;
+	mso-pagination:widow-orphan;
+	mso-outline-level:9;
+	mso-list:l4 level9 lfo5;
+	tab-stops:list 1.1in;
+	font-size:11.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:Arial;
+	mso-fareast-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";}
+p.MsoHeader, li.MsoHeader, div.MsoHeader
+	{margin:0in;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	tab-stops:center 3.0in right 6.0in;
+	font-size:12.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+p.MsoListBullet, li.MsoListBullet, div.MsoListBullet
+	{margin-top:6.0pt;
+	margin-right:0in;
+	margin-bottom:6.0pt;
+	margin-left:.25in;
+	text-indent:-.25in;
+	mso-pagination:widow-orphan;
+	mso-list:l3 level1 lfo2;
+	tab-stops:list .25in;
+	font-size:12.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+p.MsoTitle, li.MsoTitle, div.MsoTitle
+	{margin-top:12.0pt;
+	margin-right:0in;
+	margin-bottom:3.0pt;
+	margin-left:0in;
+	text-align:center;
+	mso-pagination:widow-orphan;
+	mso-outline-level:1;
+	font-size:16.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:Arial;
+	mso-fareast-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";
+	mso-font-kerning:14.0pt;
+	font-weight:bold;
+	mso-bidi-font-weight:normal;}
+p.MsoBodyText, li.MsoBodyText, div.MsoBodyText
+	{mso-style-next:"Body Text First Indent";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:6.0pt;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+p.MsoBodyTextIndent, li.MsoBodyTextIndent, div.MsoBodyTextIndent
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:6.0pt;
+	margin-left:.25in;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+p.MsoListContinue, li.MsoListContinue, div.MsoListContinue
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.25in;
+	margin-bottom:.0001pt;
+	text-indent:.25in;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+p.MsoSubtitle, li.MsoSubtitle, div.MsoSubtitle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:3.0pt;
+	margin-left:0in;
+	text-align:center;
+	mso-pagination:widow-orphan;
+	mso-outline-level:2;
+	font-size:12.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:Arial;
+	mso-fareast-font-family:"Times New Roman";
+	mso-bidi-font-family:"Times New Roman";}
+p.MsoBodyTextFirstIndent, li.MsoBodyTextFirstIndent, div.MsoBodyTextFirstIndent
+	{mso-style-parent:"Body Text";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:6.0pt;
+	margin-left:0in;
+	text-indent:10.5pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	mso-bidi-font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+a:link, span.MsoHyperlink
+	{color:blue;
+	text-decoration:underline;
+	text-underline:single;}
+a:visited, span.MsoHyperlinkFollowed
+	{color:purple;
+	text-decoration:underline;
+	text-underline:single;}
+@page Section1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.25in 1.0in 1.25in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;
+	mso-paper-source:0;}
+div.Section1
+	{page:Section1;}
+ /* List Definitions */
+@list l0
+	{mso-list-id:-129;
+	mso-list-type:simple;
+	mso-list-template-ids:-1383012902;}
+@list l0:level1
+	{mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;}
+@list l1
+	{mso-list-id:-126;
+	mso-list-type:simple;
+	mso-list-template-ids:-1506507632;}
+@list l1:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:.75in;
+	mso-level-number-position:left;
+	margin-left:.75in;
+	text-indent:-.25in;
+	font-family:Symbol;}
+@list l2
+	{mso-list-id:-125;
+	mso-list-type:simple;
+	mso-list-template-ids:1463076424;}
+@list l2:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Symbol;}
+@list l3
+	{mso-list-id:-119;
+	mso-list-type:simple;
+	mso-list-template-ids:1984352068;}
+@list l3:level1
+	{mso-level-number-format:bullet;
+	mso-level-style-link:"List Bullet";
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:.25in;
+	mso-level-number-position:left;
+	margin-left:.25in;
+	text-indent:-.25in;
+	font-family:Symbol;}
+@list l4
+	{mso-list-id:971910242;
+	mso-list-template-ids:1172311044;}
+@list l4:level1
+	{mso-level-style-link:"Heading 1";
+	mso-level-text:%1;
+	mso-level-tab-stop:.4in;
+	mso-level-number-position:left;
+	margin-left:.4in;
+	text-indent:-.4in;}
+@list l4:level2
+	{mso-level-style-link:"Heading 2";
+	mso-level-text:"%1\.%2";
+	mso-level-tab-stop:.4in;
+	mso-level-number-position:left;
+	margin-left:.4in;
+	text-indent:-.4in;}
+@list l4:level3
+	{mso-level-style-link:"Heading 3";
+	mso-level-text:"%1\.%2\.%3";
+	mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	margin-left:.5in;
+	text-indent:-.5in;}
+@list l4:level4
+	{mso-level-style-link:"Heading 4";
+	mso-level-text:"%1\.%2\.%3\.%4";
+	mso-level-tab-stop:.6in;
+	mso-level-number-position:left;
+	margin-left:.6in;
+	text-indent:-.6in;}
+@list l4:level5
+	{mso-level-style-link:"Heading 5";
+	mso-level-text:"%1\.%2\.%3\.%4\.%5";
+	mso-level-tab-stop:.7in;
+	mso-level-number-position:left;
+	margin-left:.7in;
+	text-indent:-.7in;}
+@list l4:level6
+	{mso-level-style-link:"Heading 6";
+	mso-level-text:"%1\.%2\.%3\.%4\.%5\.%6";
+	mso-level-tab-stop:.8in;
+	mso-level-number-position:left;
+	margin-left:.8in;
+	text-indent:-.8in;}
+@list l4:level7
+	{mso-level-style-link:"Heading 7";
+	mso-level-text:"%1\.%2\.%3\.%4\.%5\.%6\.%7";
+	mso-level-tab-stop:.9in;
+	mso-level-number-position:left;
+	margin-left:.9in;
+	text-indent:-.9in;}
+@list l4:level8
+	{mso-level-style-link:"Heading 8";
+	mso-level-text:"%1\.%2\.%3\.%4\.%5\.%6\.%7\.%8";
+	mso-level-tab-stop:1.0in;
+	mso-level-number-position:left;
+	margin-left:1.0in;
+	text-indent:-1.0in;}
+@list l4:level9
+	{mso-level-style-link:"Heading 9";
+	mso-level-text:"%1\.%2\.%3\.%4\.%5\.%6\.%7\.%8\.%9";
+	mso-level-tab-stop:1.1in;
+	mso-level-number-position:left;
+	margin-left:1.1in;
+	text-indent:-1.1in;}
+ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+-->
+</style></head><body style="" lang="EN-US" link="blue" vlink="purple">
+
+<div class="Section1">
+
+<p class="MsoTitle">Internet Archive Crawler Requirements Analysis<o:p></o:p></p>
+
+<p class="MsoSubtitle">2003-03-07<o:p></o:p></p>
+
+<p class="MsoSubtitle">Michele Kimpton (<a href="mailto:michele@archive.org">michele@archive.org</a>)<o:p></o:p></p>
+
+<p class="MsoSubtitle">[Raymie Stata (<a href="mailto:raymie@archive.org">raymie@archive.org</a>),
+Gordon Mohr (<a href="mailto:gojomo@archive.org">gojomo@archive.org</a>)]<o:p></o:p></p>
+
+<p class="MsoSubtitle"><!--[if !supportEmptyParas]-->&nbsp;<!--[endif]--><o:p></o:p></p>
+
+<h1><!--[if !supportLists]-->1<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span><!--[endif]-->Introduction<o:p></o:p></h1>
+
+<p class="MsoBodyText"><span style="">The Internet Archive
+in collaboration with several National Libraries is seeking to build an open
+source Crawler that can be used primarily for Web Archiving purposes meeting
+the requirements defined by the National Libraries Web Archive Consortium.<o:p></o:p></span></p>
+
+<p class="MsoBodyTextFirstIndent">This document describes in part the anticipated
+requirements for such crawling software.<span style="">&nbsp;
+</span>The first subsection discusses the “use cases” we wish to support (that
+is, it describes, at a high-level, our anticipated patterns of use).<span style="">&nbsp; </span>The following section provides a statement
+of requirements derived from those use cases.<o:p></o:p></p>
+
+<h1><!--[if !supportLists]-->2<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span><!--[endif]-->Use-case analysis<o:p></o:p></h1>
+
+<p class="MsoBodyText"><span style="">The Archive wants to
+support the following use cases:<o:p></o:p></span></p>
+
+<h2><!--[if !supportLists]-->2.1<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->Broad crawling<o:p></o:p></h2>
+
+<p class="MsoBodyText">Broad crawls are large, high-bandwidth crawls in which the
+number of sites and the number of interesting, individual pages touched is as
+important as the completeness with which any one site is covered.<span style="">&nbsp; </span>The Web is uncataloged; broad crawling is
+important for discovering unknown pages.<span style="">&nbsp;
+</span>Also, one cannot know <i style="">a priori</i>
+what parts of the Web will be important in the future; broad crawling attempts
+to ensure sufficient coverage for these unknown uses.<o:p></o:p></p>
+
+<h2><!--[if !supportLists]-->2.2<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->Narrow crawling<o:p></o:p></h2>
+
+<p class="MsoBodyText">Narrow crawls are small- to medium-sized crawls in which
+the quality criterion is complete coverage of some selected sites or
+topics.<span style="">&nbsp; </span>Narrow crawls are necessary for
+capturing sites that are known <i style="">a priori</i>
+to be important (either intrinsically or in relation to some collection being
+put together).<o:p></o:p></p>
+
+<h2><!--[if !supportLists]-->2.3<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->Continuous crawling<o:p></o:p></h2>
+
+<p class="MsoBodyText">Traditionally, crawlers have taken pains to download only
+pages they have not previously downloaded.<span style="">&nbsp;
+</span>Such crawlers are typically known as <i style="">batch
+</i>or <i style="">snapshot crawlers</i> because they
+are typically run for a fixed amount of time to take a snapshot of the Web, and
+then are restarted to do a full crawl all over again.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Continuous crawling continuously downloads
+previously fetched pages (looking for changes) as well as (possibly)
+discovering and fetching new pages.<span style="">&nbsp;
+</span>Continuous crawling is useful for capturing pages that change quickly.<span style="">&nbsp; </span>Also, when the download rates of pages are
+adjusted to reflect measured change frequencies, continuous crawling can be
+more efficient than batch crawling.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">The Archive is interested in continuous
+crawling, both for its broad and its narrow crawls.<o:p></o:p></p>
+
+<h2><!--[if !supportLists]-->2.4<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->Multi-protocol crawling<o:p></o:p></h2>
+
+<p class="MsoBodyText">The Archive is interested in crawling pages available
+through protocols other than HTTP.<span style="">&nbsp; </span>RSS
+is of particular interest.<span style="">&nbsp; </span>Additional
+protocols include HTTPS, FTP, and streaming protocols such as MMS, RTSP, and
+PNA.<o:p></o:p></p>
+
+<h2><!--[if !supportLists]-->2.5<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->Experimental crawling<o:p></o:p></h2>
+
+<p class="MsoBodyText">The Archive wants to support experiments in crawling
+techniques and technology performed by external organizations.<span style="">&nbsp; </span>Crawling for the National Digital Science
+Library done at Cornell University is a good example of what we want to
+support.<span style="">&nbsp; </span>In this project, researchers
+wanted to build a topic-focused crawler to find science-related material on the
+Web.<span style="">&nbsp; </span>They were able to write
+“analyzers” that used term-vector techniques to identify material of interest
+and were able to modify the policies of the crawler to use this information to
+direct the crawl.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">We want to be able to support projects such as
+the NSDL project.<span style="">&nbsp; </span>To do so, the crawler
+needs to be easy to extend and easy to use, and it cannot be over-encumbered
+with licensing constraints. <o:p></o:p></p>
+
+<h2><!--[if !supportLists]-->2.6<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->“Zero” administration/ease of operation<o:p></o:p></h2>
+
+<p class="MsoBodyText">The Archive does not have a large operations staff and
+thus requires a high level of automation in its crawlers.<span style="">&nbsp; </span>In particular, we imagine that a single,
+broad crawl can be administered by the part-time efforts of a single person
+(assuming reliable hardware and network connectivity).<span style="">&nbsp; </span>Also, the Archive cannot provide much
+technical support to external organizations using its crawling software, so
+this software must be easy to operate without much support.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent"><!--[if !supportEmptyParas]-->&nbsp;<!--[endif]--><o:p></o:p></p>
+
+<h1><!--[if !supportLists]-->3<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span><!--[endif]-->Requirements<o:p></o:p></h1>
+
+<p class="MsoBodyText">We believe that the following requirements are necessary
+to support the above use cases:<o:p></o:p></p>
+
+<h2><!--[if !supportLists]-->3.1<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->Extensibility<o:p></o:p></h2>
+
+<p class="MsoBodyText">Extensibility is the ability to change the behavior of the
+crawler: its selection policy, its scheduling policy, what it stores to disk,
+and so forth.<span style="">&nbsp; </span>Extensibility is our most
+important requirement.<span style="">&nbsp; </span>It is needed to
+support almost all of the use cases above (broad and narrow crawling,
+continuous crawling, multi-protocol crawling, ease of operation, and, as
+mentioned above, experimental crawling).<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">As enumerated below, extensibility applies to
+many aspects of the crawler.<span style="">&nbsp; </span>At a high
+level, what we really want is a <i style="">framework</i>
+for building crawlers, not a particular crawler embodying specific policies or
+capabilities.<span style="">&nbsp; </span>A <i style="">crawl designer</i> should be able to put together an instance of this
+framework to meet the needs of a specific crawling project.<span style="">&nbsp; </span>At the same time, we do <i style="">not</i> want a traditional object-oriented framework that <i style="">requires</i> programming to put together
+useful systems.<span style="">&nbsp; </span>As we discuss below,
+while the ability to plug new, custom code into the framework is important, it
+is also important that the framework support extensibility through
+parameterization as well. <o:p></o:p></p>
+
+<h3><!--[if !supportLists]-->3.1.1<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->Extensible aspects of the crawler<o:p></o:p></h3>
+
+<p class="MsoBodyText">Many different aspects of the crawler need to be
+extensible.<span style="">&nbsp; </span>In this subsection, we list
+<i style="">what</i> needs to be extensible in the
+crawler; in the following subsection, we list <i style="">how</i> this extensibility is to be achieved.<o:p></o:p></p>
+
+<h4><!--[if !supportLists]-->3.1.1.1<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;
+</span><!--[endif]-->Protocols<o:p></o:p></h4>
+
+<p class="MsoBodyText">It should be easy to add new downloading protocols to the
+framework.<o:p></o:p></p>
+
+<h4><!--[if !supportLists]-->3.1.1.2<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;
+</span><!--[endif]-->Selection (discovery and filtering)<o:p></o:p></h4>
+
+<p class="MsoBodyText">The <i style="">selection policy</i>
+determines what the crawler will download.<span style="">&nbsp;
+</span>Selection is typically the product of two mechanisms: a <i style="">discovery</i> mechanism by which new URLs
+are identified, and a <i style="">filtering</i>
+mechanism that decides which of the discovered URLs is to be downloaded.<span style="">&nbsp; </span>In continuous crawls in which old URLs are
+recrawled, there also needs to be a filtering process to eliminate URLs that
+are no longer of interest.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Selection policies are of vital importance to
+both broad and narrow crawlers.<span style="">&nbsp; </span>It is
+an area in which we expect there to be significant, on-going research and
+experimentation.<span style="">&nbsp; </span>Thus, our crawler
+framework must support the widest-possible extensibility when it comes to
+discovery and filtering mechanisms.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">The discovery process can sometimes happen
+outside of the crawler itself.<span style="">&nbsp; </span>For
+example, some organizations have access to Web proxies or other usage
+information that can be good sources of URLs to crawl.<span style="">&nbsp; </span>To support external discovery and filtering
+mechanisms, it must be possible to both add and remove large numbers of URLs
+from the crawler while a crawl is in process.<o:p></o:p></p>
+
+<h4><!--[if !supportLists]-->3.1.1.3<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;
+</span><!--[endif]-->Scheduling<o:p></o:p></h4>
+
+<p class="MsoBodyText">The <i style="">scheduling
+policy</i> (sometimes called <i style="">ranking
+policy</i>) determines the order in which pending URLs are downloaded.<span style="">&nbsp; </span>The scheduling and selection policies
+together define the contents of the collection obtained by a crawl, and thus
+are of enormous interest to crawl designers.<span style="">&nbsp;
+</span>Significant flexibility is required with respect to both.<span style="">&nbsp; </span>However, flexibility with respect to
+scheduling is particularly difficult to provide because the scheduling policy
+is determined by the crawler’s <i style="">frontier</i>
+of pending URLs.<o:p></o:p></p>
+
+<p class="MsoBodyText">A crawler’s frontier is the collection of URLs that the
+crawler intends to download in the future.<span style="">&nbsp;&nbsp;
+</span>In a batch crawl, the frontier contains only new URLs (URLs that have
+not been downloaded by this crawl).<span style="">&nbsp; </span>In
+a continuous crawl, the frontier can contain both new URLs and old URLs that
+are due to be recrawled.<span style="">&nbsp; </span>The scheduling
+policy determines the order in which elements are removed from this
+frontier.<span style="">&nbsp; </span>For broad crawling the
+frontier can become very large, containing as many as 10’s of billions of URLS,
+and thus, in a scalable crawler, the frontier must be a disk-based data
+structure.<span style="">&nbsp; </span>Disk-based data structures
+can have high latency, but the frontier is on the critical path of the crawler,
+where latency cannot be tolerated.<span style="">&nbsp;
+</span>Thus, a good frontier requires significant programming skill to
+implement and tune.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">As a result, we cannot expect new frontiers to
+be written quickly and easily, and thus flexibility for scheduling policies
+cannot come primarily from writing new frontier implementations.<span style="">&nbsp; </span>Rather, it is important that the crawler
+framework come with a variety of frontier implementations supporting a variety
+of scheduling policies.<span style="">&nbsp; </span>At the same
+time, to support experimentation and further development, there must be a good
+API for defining new frontier implementations.<o:p></o:p></p>
+
+<h4><!--[if !supportLists]-->3.1.1.4<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;
+</span><!--[endif]-->Politeness<o:p></o:p></h4>
+
+<p class="MsoBodyText">High-capacity crawlers can easily overwhelm a low-end Web
+server and can even put stress on high-end Web servers.<span style="">&nbsp; </span>Thus, it is very important that crawlers be
+“polite,” limiting the load that they put onto a Web server.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Unfortunately, the need to be polite sometimes
+conflicts with the scheduling policy of a crawl.<span style="">&nbsp; </span>For example, a simple politeness policy is to stagger, over time,
+the pages downloaded from a given site.<span style="">&nbsp;
+</span>However, as discussed above, it is sometimes desirable to download
+images and other objects associated with a page immediately after the page
+itself is downloaded.<span style="">&nbsp; </span>If this latter
+requirement is particularly important to the crawl, then a more sophisticated
+politeness policy is needed to accommodate it.<span style="">&nbsp;
+</span>At the same time, when such freshness issues are not important to a
+crawl, it is generally considered neighborly to space downloads from a site as
+far apart as possible.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">The crawler must be flexible regarding the
+politeness policies it implements.<span style="">&nbsp;
+</span>Again, there really is no such thing as a “one size fits all” crawler;
+what is needed is a framework that accommodates a wide variety of policies.<o:p></o:p></p>
+
+<h4><!--[if !supportLists]-->3.1.1.5<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;
+</span><!--[endif]-->Document processing<o:p></o:p></h4>
+
+<p class="MsoBodyText">Once a document is downloaded, it is processed for a
+variety of reasons.<span style="">&nbsp; </span>Features might be
+extracted for the purpose of further crawling (e.g., links for most crawls,
+plus link-text for topic-directed crawls).<span style="">&nbsp;
+</span>Features might be extracted for the sake of collecting statistics, and
+the page itself might be transformed into some appropriate output format.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Thus, the crawler must support a framework for
+pluggable “analyzers” that process documents.<span style="">&nbsp;
+</span>Further, this framework must support effective interoperability among
+analyzers, ensuring that the good work of one group can be built-upon by
+others.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Analyzers should have access to as much
+metadata as possible.<span style="">&nbsp; </span>This includes the
+URL used to fetch the object, download timestamps, DNS resolution information,
+and request and response headers used during the transaction (plus any other
+material used to fetch the object, such as passwords or SSL keys).<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Analyzers should have access to the results of <i style="">all</i> requests, not just successful
+ones.<span style="">&nbsp; </span>This is necessary, for example,
+for detecting change in the Web, or for detecting the edges of the “deep
+Web.”<span style="">&nbsp; </span>This means recording, for
+example, 30x (moved/redirect) and 40x (invalid/not found/unauthorized)
+responses.<span style="">&nbsp; </span>It also means recording
+requests that are prevented by robot exclusion rules.<span style="">&nbsp; </span>Finally, automatically fetched robot-exclusion files should also
+be subject to regular analysis (rather than be handled by a separate path).<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Link extraction is, of course, a very important
+form of document processing.<span style="">&nbsp;
+</span>Extensibility in this regard means that it should be easy to add modules
+to handle Javascript, Flash, and other media-types that have embedded links.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Another form of document processing is
+duplicate elimination.<span style="">&nbsp; </span>It should be
+possible for the crawler to recognize, during the crawl, that a duplicate has
+been encountered so that special (more efficient) steps can be taken. Any
+special duplicate handling should be noted in the crawler output and amenable
+to analysis by standard tools. It should be possible to vary the definition of
+“duplicate” used (from very strict to very loose).<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Output is another important form of document
+processing.<span style="">&nbsp; </span>The output of the crawler
+should be highly configurable in both the selection of data to be output and
+the format in which it is output.<span style="">&nbsp; </span>While
+one typically saves the pages from a crawl, crawls are often run simply to
+collect features or statistics.<span style="">&nbsp; </span>In
+these cases, the pages themselves are not stored, rather the features and/or
+statistics are extracted in the crawler and stored directly to disk, reducing
+disk-space requirements significantly.<span style="">&nbsp;
+</span>The crawler must support this type of output.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">File formats for output vary.<span style="">&nbsp; </span>In the case of pages, for example, people
+use ZIP files, tar files, or the Internet Archive’s “ARC” file.<span style="">&nbsp; </span>We need to support ARC files, whose format
+we will document, expand where necessary, and promote as a general standard.
+Our framework must accommodate third-party programmatic extension to other
+formats when necessary. <o:p></o:p></p>
+
+<h4><!--[if !supportLists]-->3.1.1.6<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;
+</span><!--[endif]-->Interactivity<o:p></o:p></h4>
+
+<p class="MsoBodyText">The Web is becoming increasingly interactive: to receive
+Web pages, surfers must often fill out forms, and browsers must support
+authentication and cookie mechanisms.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">To keep pace with this ever-more interactive
+Web, crawlers must support these interaction mechanisms.<span style="">&nbsp; </span>At the very least, they must support cookies
+and simple password schemes.<span style="">&nbsp; </span>And there
+is an increasing desire for even more support, thus there needs to be
+extensibility mechanisms to allow crawl-designers to extend the repertoire of
+interactions supported by the crawl.<o:p></o:p></p>
+
+<h3><!--[if !supportLists]-->3.1.2<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->Extensibility mechanisms<o:p></o:p></h3>
+
+<p class="MsoBodyText">There are two well-known mechanisms for making software
+extensible: parameterization and code extensions.<span style="">&nbsp; </span>Parameterization is easy to use, but is restrictive in what it
+can support.<span style="">&nbsp; </span>Code extensions requires
+programming, but supports a wider range of flexibility.<span style="">&nbsp; </span>As discussed below, the crawler framework
+should support both forms of extensibility.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">In addition to supporting both forms of
+extensibility, the crawler should support dynamic extension; that is, changing
+of the crawl while a crawl is in process.<span style="">&nbsp;
+</span>We discuss this issue below as well.<o:p></o:p></p>
+
+<h4><!--[if !supportLists]-->3.1.2.1<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;
+</span><!--[endif]-->Parameterization<o:p></o:p></h4>
+
+<p class="MsoBodyText">Extensibility through parameterization is the ability to
+customize the behavior of the crawl through the use of code modules whose
+behavior can be changed by supplying appropriate parameters.<span style="">&nbsp; </span>For example, a frontier module might have a
+politeness parameter controlling how much time to wait before revisiting a
+given server, or a scheduling parameter controlling whether image objects from
+a page are put at the front or the end of the crawling queue.<span style="">&nbsp; </span>As another example, a filter module might
+take a set of regular expressions that control what newly-discovered URLs are
+to be allowed into the frontier.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Another form of parameterization is the ability
+to control, from a simple, run-time configuration file, which code modules are
+used during the crawl.<span style="">&nbsp; </span>For example, one
+implementation of the frontier might be based on a breadth-first crawling
+policy; a different implementation might be based on a page-rank-ordered
+policy.<span style="">&nbsp; </span>Through simple directives in
+the crawler’s configuration file, the crawl designer should be able to select
+from among such frontier implementations.<span style="">&nbsp;
+</span>(Of course, these modules themselves might be further parameterized; as
+discussed above, for example, both of these modules might have a flag
+indicating that images from a page are to be treated as exceptions to the
+general scheduling policy, ensuring that such images get downloaded
+contemporaneously with the pages referring to them.)<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">At a minimum, the crawler framework should have
+parameters controlling the following aspects of the crawl:<o:p></o:p></p>
+
+<p class="MsoListBullet"><!--[if !supportLists]--><span style="font-family: Symbol;">·<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><!--[endif]--><b style="">Filtering.</b><span style="">&nbsp; </span>Simple URL-based filtering in which patterns
+specify hostnames and/or paths of interest.<span style="">&nbsp;
+</span>Also, it must be possible to filter based on hop counts, i.e., based on
+the number of hops from a<span style="">&nbsp; </span>page allowed
+by the URL-based tests.<o:p></o:p></p>
+
+<p class="MsoListBullet"><!--[if !supportLists]--><span style="font-family: Symbol;">·<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><!--[endif]--><b style="">Scheduling.</b><span style="">&nbsp; </span>As mentioned above, scheduling is determined
+in large part by the types of frontiers that are allowed by the crawler.<span style="">&nbsp; </span>We believe the following types of frontiers
+are necessary:<o:p></o:p></p>
+
+<p class="MsoListBullet" style="margin-left: 0.5in;"><!--[if !supportLists]--><span style="font-family: Symbol;">·<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><!--[endif]--><b style="">Multiple-priority,
+breadth-first frontier.</b><span style="">&nbsp; </span>These
+frontiers allow efficient, disk-based implementations that can scale to very
+large crawls.<span style="">&nbsp; </span>Multiple priorities means
+there are multiple queues with different priorities, allowing one to schedule
+“urgent” downloads above the basic queue.<span style="">&nbsp;
+</span>Such urgent downloads would support, for example, the download of an
+image contemporaneously with the page containing it.<span style="">&nbsp; </span>These priorities can also be used in continuous crawls, wherein
+frequently-changing pages can be given a higher priority than slowly-changing
+ones.<o:p></o:p></p>
+
+<p class="MsoListBullet" style="margin-left: 0.5in;"><!--[if !supportLists]--><span style="font-family: Symbol;">·<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><!--[endif]--><b style="">Site-first
+frontier.</b><span style="">&nbsp; </span>These frontiers are
+closer to depth-first crawlers, attempting to complete sites as quickly as
+possible before starting on new sites.<span style="">&nbsp;
+</span>Like breadth-first frontiers, these are very scalable and can support a
+priority scheme.<o:p></o:p></p>
+
+<p class="MsoListBullet" style="margin-left: 0.5in;"><!--[if !supportLists]--><span style="font-family: Symbol;">·<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><!--[endif]--><b style="">Dynamically
+ranked frontier.</b><span style="">&nbsp; </span>The previous
+frontiers assign an unchanging priority to URLs when they are (re)inserted into
+the frontier.<span style="">&nbsp; </span>A dynamically ranked
+frontier allows the crawl to update URL priorities after insertion.<span style="">&nbsp; </span>Such frontiers can be used, for example, to
+download pages in close-to-Pagerank order and also allow ranks to be modified
+according to linguistic or other considerations.<span style="">&nbsp; </span>These frontiers typically have an in-memory component that limits
+their scalability according to the amount of memory on the crawler machines,
+and thus are less scalable than the statically ranked frontiers.<o:p></o:p></p>
+
+<p class="MsoListContinue" style="text-indent: 0in;">All of these frontiers must
+support distribution across multiple machines.<span style="">&nbsp;
+</span>They should support continuous crawling and flexible politeness
+policies.<o:p></o:p></p>
+
+<p class="MsoListBullet"><!--[if !supportLists]--><span style="font-family: Symbol;">·<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><!--[endif]--><b style="">HTTP.</b><span style="">&nbsp; </span>The crawler must come with built-in support
+for HTTP (v. 1.1).<span style="">&nbsp; </span>This HTTP
+implementation should support robot exclusions, but it should also be possible
+to ignore robot exclusions.<span style="">&nbsp; </span>This module
+should support parameterization of outgoing headers (e.g., allowing the crawl
+designer to set User-Agent and other header fields).<span style="">&nbsp; </span>This module should support use of HTTP’s if-modified-since header
+(and also support <i style="">not</i> using it).<b style=""><o:p></o:p></b></p>
+
+<p class="MsoListBullet"><!--[if !supportLists]--><span style="font-family: Symbol;">·<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><!--[endif]--><b style="">Link extraction.</b><span style="">&nbsp; </span>The crawler should be able to extract links
+from HTML and from Flash objects.<span style="">&nbsp; </span>On
+HTML objects, it should make a “best effort” at extracting links from
+Javascript and other scripting languages.<b style=""><o:p></o:p></b></p>
+
+<p class="MsoListBullet"><!--[if !supportLists]--><span style="font-family: Symbol;">·<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><!--[endif]--><b style="">Output.</b><span style="">&nbsp; </span>As mentioned above, output to ARC files, TAR
+files, and ZIP files needs to be supported.<span style="">&nbsp;
+</span>There must be a mechanism for controlling what objects get saved, based
+both on media-type and also on URL-based tests.<b style=""><o:p></o:p></b></p>
+
+<p class="MsoBodyText">Crawl-designers will not have to write new pieces of code
+to achieve the above-listed changes.<b style=""><o:p></o:p></b></p>
+
+<h4><!--[if !supportLists]-->3.1.2.2<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;
+</span><!--[endif]-->Code extensions<o:p></o:p></h4>
+
+<p class="MsoBodyText">Extensibility through code extensions is the ability to
+change the behavior of the crawl by inserting into the crawling software
+customize modules that replace or augment standardized modules.<span style="">&nbsp; </span>This allows the crawl design to develop (or
+have developed) modules that meet needs that cannot be met through
+parameterization of existing modules.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Support for code extensions is difficult.<span style="">&nbsp; </span>It is one thing for the crawler’s original
+authors write two or three modules from which the crawl operator can
+choose.<span style="">&nbsp; </span>It is quite another to design
+and document appropriate internal APIs that would allow third parties to write
+their own modules.<span style="">&nbsp; </span>Such an extensible
+design cannot be added to a crawler after it has been written; it influences
+all aspects of the crawler’s internal composition and must be contemplated from
+the very beginning.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">An extensible crawling framework must support
+code extensions in its downloading modules (which impacts extensibility of
+protocols and interactivity), its frontier (impacts scheduling and politeness),
+frontier insertion (selection), and document processing (feature extraction,
+output, discovery, filtering).<span style="">&nbsp; </span>There
+must also be a good internal infrastructure for the various modules to
+communicate their results to one another; this is particularly the case for
+communicating the results of document processing throughout the crawler.<o:p></o:p></p>
+
+<h4><!--[if !supportLists]-->3.1.2.3<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;&nbsp;&nbsp;
+</span><!--[endif]-->Dynamic extensibility<o:p></o:p></h4>
+
+<p class="MsoBodyText">Crawls often extend over days and even weeks; continuous
+crawls can run for months.<span style="">&nbsp; </span>It is not
+enough that a long-running crawl be extensible when it is first started, it
+must be possible to change the crawl <i style="">during</i>
+the crawl itself.<span style="">&nbsp; </span>To change policies,
+it may be necessary to temporarily halt the crawler, but the restart process
+must be reasonably fast and must not lose track of the state of the crawl.<o:p></o:p></p>
+
+<h2><!--[if !supportLists]-->3.2<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->High bandwidth<o:p></o:p></h2>
+
+<p class="MsoBodyText">A single (adequately-configured) Pentium-based machine
+should be able to download 10-20M documents per day (which translates roughly
+to 15-30 Mbps bandwidth averaged over the entire day).<span style="">&nbsp; </span>Further, it should be possible to distribute
+a crawl over 10-20 such machines to achieve 10-20x improvements in crawling
+bandwidth.<o:p></o:p></p>
+
+<h2><!--[if !supportLists]-->3.3<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->Sustained bandwidth<o:p></o:p></h2>
+
+<p class="MsoBodyText">Bandwidth of the crawler should not stop dropping until at
+least 2.5B documents have been downloaded (if at all).<span style="">&nbsp; </span>(This assumes no interference from
+politeness issues, e.g., an adequate pool of sites to pick from.)<o:p></o:p></p>
+
+<h2><!--[if !supportLists]-->3.4<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->Incrementality<o:p></o:p></h2>
+
+<p class="MsoBodyText">The crawler should be usable for small as well as large
+crawls.<span style="">&nbsp; </span>While it should be easy to use
+for all crawls, it should be brain-dead simple for small crawls, i.e., the
+operator of a small crawl should not be forced to suffer unneeded complexity
+just because we also want to support large crawls.<span style="">&nbsp; </span>We believe the best way to support this requirement is a default
+configuration of the “toolkit” that does an adequate job for simple crawling
+problems.<o:p></o:p></p>
+
+<h2><!--[if !supportLists]-->3.5<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->Portability<o:p></o:p></h2>
+
+<p class="MsoBodyText">The crawler must run very well on Linux. Where practical,
+the crawler should also be capable of small and test runs on <span style="">&nbsp;</span>Windows 2K/XP.<span style="">&nbsp; </span>This means it is written in languages and with middleware and
+libraries that are portable.<o:p></o:p></p>
+
+<h2><!--[if !supportLists]-->3.6<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->Ease of operation<o:p></o:p></h2>
+
+<p class="MsoBodyText">As suggested in 3.4, ease of operation is a somewhat
+relative term.<span style="">&nbsp; </span>A simple,
+single-machine, multi-hour crawl should be attainable by operators with
+relatively primitive OS administrative skills and no programming skills.<span style="">&nbsp; </span>A complex, multi-machine, multi-week crawl will
+require more advanced skills.<span style="">&nbsp; </span>But in
+either case, through a combination of simplicity and good documentation, the
+crawler should be operable by anybody with the requisite OS and programming
+skills; appeals to a secret “oral tradition” (unfortunately common when it
+comes to crawlers) should absolutely not be necessary.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent"><span style="">&nbsp;</span>In
+addition to being simple to operate, the crawler should require little
+attention or effort while it is underway.<span style="">&nbsp;
+</span>While exceptional conditions requiring operator intervention will always
+exist, the crawler should be as robust to networking and other problems as
+possible.<span style="">&nbsp; </span>The operator should not be
+required to supply an ongoing list of URLs to download or otherwise feed the
+crawler to keep it going (although it <i style="">should</i>
+be possible for an operator to insert URLs if they want to).<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Long (multi-day crawls) can be temporarily
+halted for a number of reasons: the WAN connection becomes unavailable, a bug
+in the software is tickled, or the crawling policy needs to be changed.<span style="">&nbsp; </span>To support such interruptions, it must be
+possible to <i style="">restart</i> the crawl from
+data stored on disk.<span style="">&nbsp; </span>Ideally, such
+restarts should be “clean” in that data is not lost; e.g., if a document is
+being downloaded but does not quite finish when the crawler is shut down, then
+the crawler should attempt to download that document again when it restarts.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Good logging (including control over log
+output) is also necessary for monitoring the crawler’s behavior and diagnosing
+any problems. Logging should also support long-term confidence in the output of
+crawling activity, assisting in the determination of data provenance and
+authenticity. However, such logs should never become necessary to usefully analyze
+crawl results: standalone ARC files should remain sufficient and complete as a
+self-contained crawl record.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Some kind of “control panel” is needed to allow
+the operator perform basic operations such as starting a crawl, monitoring the
+crawl’s progress, initiating a temporary halt to the crawl or changing the
+logging parameters. A web-based interface for performing these tasks, from the
+local machine or remotely, should be offered. <o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Finally, “ease of operation” extends to
+software required by the crawler as well as the crawler itself.<span style="">&nbsp; </span>For example, although object-request brokers
+(ORBs) <i style="">per se</i> are acceptable, many of
+them are very difficult to administer, and the crawl must not depend on such a
+one.<o:p></o:p></p>
+
+<h2><!--[if !supportLists]-->3.7<span style="font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant: normal; font-weight: normal; font-size: 7pt; line-height: normal; font-size-adjust: none; font-stretch: normal;">&nbsp;&nbsp;
+</span><!--[endif]-->Open licensing<o:p></o:p></h2>
+
+<p class="MsoBodyText">While not a technical requirement <i style="">per se</i>, we believe open licensing is necessary to achieve our
+goals, especially the goal of external collaboration.<span style="">&nbsp; </span>The Archive has extensive experience with using proprietary
+crawlers from other organizations.<span style="">&nbsp; </span>We
+have found that the activities of the Archive have a low priority at these
+organizations, and thus it can take a very long time to get permission to do
+anything (if we can get it at all).<span style="">&nbsp;
+</span>Also, to support experiments to be done at Universities and other such
+institutions, we have wanted to give third parties access to crawling
+technology and have been hindered in doing so.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">Thus, we want a crawling framework in which we
+do not have to get permission to do most of the things we want to do.<span style="">&nbsp; </span>Ideally, we want a completely open-source
+crawler.<span style="">&nbsp; </span>At the very least, we want a
+crawler that anyone (e.g., the Archive, Universities, and even corporate
+research labs) can use for non-commercial purposes <i style="">without</i> seeking permission from the copyright holder.<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">We expect the “Lesser” (or “Library”) Gnu
+Public License (LGPL) to meet our licensing needs, and we plan to release our
+work at a minimum under this license. (Other license options are not
+precluded.)<o:p></o:p></p>
+
+<p class="MsoBodyTextFirstIndent">On a related topic, the crawler must not depend
+on middleware or other software that comes with prohibitive licensing terms.</p>
+
+</div>
+
+</body></html>
