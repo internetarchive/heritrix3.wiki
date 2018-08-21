@@ -84,3 +84,13 @@ bean contains the domains for which the overlays will be applied.
 The performance penalty for using overlays is minor, as extra steps
 early in URI processing decorate the URI with all applicable overlays at
 once.
+
+### Precedence
+
+(XXX is this correct?) In case multiple overlays apply to the same URI and
+want to apply different values for the same setting, the following
+precedence rules apply:
+
+* `DecideRuledSheetAssociation`s take precedence over `SurtPrefixesSheetAssociation`s
+* `DecideRuledSheetAssociation`s that appear later in `crawler-beans.cxml` take precedence over those that appear earlier
+* in case of competing `SurtPrefixesSheetAssociation`s, more specific SURTs take precedence over less specific ones
