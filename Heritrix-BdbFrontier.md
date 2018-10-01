@@ -48,9 +48,7 @@ updated only when a queue grows into the largest group.
 
 The storage of the queue is managed via an embedded [BDB JE](http://www.oracle.com/technetwork/database/berkeleydb/overview/index-093405.html) database. This is a simple Key-Value store, so the multitude of queues are implemented as key prefixes. Each CrawlURI is stored in the BDB database as a binary blob serialised using Kryo, under a key that combines the queue prefix (classKey) and the crawl priority of the CrawlURI.
 
-The list of active/snoozed/etc. queues is held in memory, and written to disk during checkpointing in JSON format. Hence, if the frontier database is reused without resuming from a checkpoint, all the CrawlURIs are still there, but they won't be visited unless the crawl comes across a new CrawlURI that belongs to the same queue. At that point, the frontier will examine the database and find more work to do.
-
-This is all done using a `ObjectIdentityBdbManualCache` which makes it possible to interact with the database as a simple collection while only holding in memory those things that are needed.
+The list of active/snoozed/etc. queues is held in memory, and written to disk during checkpointing in JSON format. If you resume from a checkpoint, the BdbFrontier is reused, but the necessary queue information comes from the JSON files. If the frontier database is reused _without_ resuming from a checkpoint, the database is 'truncated' and all the data in the BdbFrontier is discarded.
 
 Updating the contents of the frontier from multiple threads requires care, as changes have to be made and committed to disk without conflicts occurring. Once any changes have been made to e.g. a WorkQueue, the `wq.makeDirty()` call is used to initiate a process where the WorkQueue is serialised out to disk and read back in again (to ensure consistency, but dropping any transient fields). This means updates to each WorkQueue must be synchronised across threads so no two updates are happening at the same time. e.g.
 
@@ -60,3 +58,5 @@ Updating the contents of the frontier from multiple threads requires care, as ch
       wq.makeDirty();
     }
 ```
+
+This is all done using a `ObjectIdentityBdbManualCache` which makes it possible to interact with the database as a simple collection while only holding in memory those things that are needed.
