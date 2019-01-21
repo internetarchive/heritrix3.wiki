@@ -38,9 +38,7 @@ warcWriter:
   </bean> 
 ```
 
- 
-
-    Legacy Duplication Reduction Configuration
+# Legacy Duplication Reduction Configuration
 
 Starting in release 1.12.0, a number of Processors can cooperate to
 carry forward URI content history between crawls (see
