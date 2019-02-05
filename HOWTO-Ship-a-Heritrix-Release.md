@@ -1,43 +1,24 @@
-# Heritrix 1.X
+The continuous builds are at: <https://builds.archive.org/job/Heritrix-3/> and <https://travis-ci.org/internetarchive/heritrix3>
 
-## Background
+The Heritrix issue tracker is at: <https://github.com/internetarchive/heritrix3/issues>
 
-The continuous builds are at:
+The GitHub project is at: <https://github.com/internetarchive/heritrix3>
 
-<https://builds.archive.org/job/Heritrix-3/>
+The project homepage is at:<http://crawler.archive.org>
 
-and
-
-<https://travis-ci.org/internetarchive/heritrix3>
-
-The Heritrix issue tracker is at:
-
-<https://github.com/internetarchive/heritrix3/issues>
-
-The GitHub project is at:
-
-<https://github.com/internetarchive/heritrix3>
-
-The project homepage is at:
-
-<http://crawler.archive.org>
-
-And of course this wiki's entry page is:
-
-<https://github.com/internetarchive/heritrix3/wiki>
+And of course this wiki's entry page is: <https://github.com/internetarchive/heritrix3/wiki>
 
 In a release number X.Y.Z, X is the 'major' release number, Y is the
-'minor' release number, and 'Z' is the 'micro' release number.
+'minor' release number, and 'Z' is the 'micro' release number. Interim releases 
+may also have an additional `-SUFFIX`. For more details, see [Version
+Numbering](Version%20Numbering)
 
-All official releases have an even 'minor' release number; any build
-with an odd 'minor' release number can be assumed to be a developer's
-build or something off the continuous build box.
 
 ## Getting Started
 
 Before any release, verify that:
 
--   all tracked issuess targeted for that release are resolved or
+-   all tracked issues targeted for that release are resolved or
     rescheduled for a later release
 -   the continuous build box builds successfully, and all automatic unit
     tests pass, both on a local developer box and the build box
@@ -69,9 +50,6 @@ Add acknowledgement of any new or outside contributors to this release.
 Make a commit to the trunk that sets the official release version number
 and links the in-distribution 'release notes' to the full wiki release
 notes.
-
-Version numbering follows [Version
-Numbering](Version%20Numbering)
 
 ## 'Smoke Test'
 
