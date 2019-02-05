@@ -126,7 +126,7 @@ and for releases:
 
 ## Create a release on GitHub
 
-Go to <https://github.com/internetarchive/heritrix3/releases> and create a release from the release tag. Add a brief summary and include links to the `dist` TAR and ZIP files.
+Go to <https://github.com/internetarchive/heritrix3/releases> and create a release from the release tag. Add a brief summary and include links to the `dist` TAR and ZIP files hosted on Maven Central (see e.g. <https://oss.sonatype.org/content/repositories/releases/org/archive/heritrix/heritrix/3.4.0-20190205/>).
 
 ## Announce
 
