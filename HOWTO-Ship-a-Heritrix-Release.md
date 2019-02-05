@@ -124,6 +124,10 @@ and for releases:
     mvn -Possrh release:perform
 
 
+## Create a release on GitHub
+
+Go to <https://github.com/internetarchive/heritrix3/releases> and create a release from the release tag. Add a brief summary and include links to the `dist` TAR and ZIP files.
+
 ## Announce
 
 Update the wiki release notes with the actual release date.
