@@ -20,6 +20,7 @@
             scope](national%20or%20regional%20domain%20scope)
         -   [Contributing to Heritrix](Contributing%20to%20Heritrix)
     -   [Current Releases](Current%20Releases)
+        -   [Release Notes - Heritrix 3.4.0-20190207](Release%20Notes%20-%20Heritrix%203.4.0-20190207)
         -   [Release Notes - Heritrix
             3.2.0](Release%20Notes%20-%20Heritrix%203.2.0)
         -   [Release Notes - 1.14.4](Release%20Notes%20-%201.14.4)
