@@ -12,7 +12,7 @@ to add details here.
 -   **[The British Library](http://www.bl.uk/)** - uses Heritrix 1.14.3
     as the crawler for our [Domain Research Project](index).
     Collaborated with the National Library of New Zealand to develop the
-    [Web Curator Tool](http://webcurator.sourceforge.net/) which also
+    [Web Curator Tool](https://github.com/DIA-NZ/webcurator) which also
     uses Heritrix as the underlying crawler and is presently used to
     drive the [UK Web Archive](http://www.webarchive.org.uk/ukwa/).
 -   **[The Library of Congress](http://www.loc.gov/webarchiving/)** -
