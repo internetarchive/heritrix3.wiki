@@ -16,7 +16,7 @@ If you notice our crawler behaving poorly – The Internet Archive uses archive.
 
 # Downloads
 
-Heritrix 3.x [latest stable](#master-builds) development snapshot: https://builds.archive.org/job/Heritrix-3/lastStableBuild/org.archive.heritrix$heritrix/
+Heritrix 3.x [latest stable](#master-builds) development snapshot: http://builds.archive.org/maven2/org/archive/heritrix/heritrix/3.4.0-SNAPSHOT/heritrix-3.4.0-SNAPSHOT-dist.zip
 
 Heritrix [3.3.0-LBS-2016-02](#heritrix-330-lbs-2016-02-may-2016): https://sbforge.org/nexus/index.html#view-repositories;thirdparty~browsestorage
 
@@ -36,7 +36,7 @@ For more details see https://raw.github.com/internetarchive/heritrix3/master/dis
 
 ## 'Master' builds
 
-The latest stable builds of Heritrix can be downloaded from [https://builds.archive.org/](https://builds.archive.org/job/Heritrix-3/lastStableBuild/org.archive.heritrix$heritrix/).
+The latest stable builds of Heritrix can be downloaded from [http://builds.archive.org/](http://builds.archive.org/maven2/org/archive/heritrix/heritrix/).
 
 This represents the most up-to-date version of Heritrix and may include fixes for significant issues.
 
