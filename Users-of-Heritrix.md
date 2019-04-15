@@ -71,6 +71,7 @@ to add details here.
     content.  E.g. slide \#12 in this presentation: [Migration from Fast
     ESP to Lucene Solr - Michael
     McIntosh](http://www.slideshare.net/lucenerevolution/michael-mcintosh-esp2solreurocon2011)
+-   [York University Libraries](https://www.library.yorku.ca/web/) - uses Heritrix 3 to crawl local web content for common records schedule.
 -   \[add yourself here\]
 
 ## Research Projects
