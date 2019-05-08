@@ -46,6 +46,7 @@ Heritrix 3 H3 useful scripts to run in the scripting console.
     Regex](#Heritrix3UsefulScripts-RetireQueuesMatchingRegex)
 -   [Determine which multi-machine crawler is responsible for given
     URI](#Heritrix3UsefulScripts-Determinewhichmulti-machinecrawlerisresponsibleforgivenURI)
+-   [Print all sheet associations and all sheet properties](#print-all-sheet-associations-and-all-sheet-properties)
 
 ### get a list of seeds from the seeds file on disk
 
@@ -485,4 +486,31 @@ import org.archive.net.UURIFactory
 uris=['http://foo.com','http://bar.org']
 mapper = appCtx.getBean("hashCrawlMapper")
 uris.each{ uri -> rawOut.println(uri + ":" + mapper.map(new CrawlURI(UURIFactory.getInstance(uri)))) }
+```
+
+### Print all sheet associations and all sheet properties
+
+This enumerates all the surt-sheet associations, and enumerates all the sheets and their settings.
+
+```groovy
+//Groovy
+mgr = appCtx.getBean("sheetOverlaysManager")
+
+//review the associations
+rawOut.println("------------------");
+rawOut.println("SHEET ASSOCIATIONS");
+rawOut.println("------------------\n");
+mgr.sheetNamesBySurt.each{ k, v -> 
+    rawOut.println("$k\n $v\n")
+}
+
+// List the sheets:
+rawOut.println("------")
+rawOut.println("SHEETS")
+rawOut.println("------\n")
+mgr.getSheetsByName().each{ name, sheet ->
+    rawOut.println("$name")
+    sheet.getMap().each{ k, v -> rawOut.println("$k = $v") }
+    rawOut.println("")
+}
 ```
