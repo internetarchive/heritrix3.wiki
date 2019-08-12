@@ -18,13 +18,7 @@ If you notice our crawler behaving poorly – The Internet Archive uses archive.
 
 Heritrix 3.x [latest stable](#master-builds) development snapshot: http://builds.archive.org/maven2/org/archive/heritrix/heritrix/3.4.0-SNAPSHOT/heritrix-3.4.0-SNAPSHOT-dist.zip
 
-Heritrix [3.3.0-LBS-2016-02](#heritrix-330-lbs-2016-02-may-2016): https://sbforge.org/nexus/index.html#view-repositories;thirdparty~browsestorage
-
-Heritrix 3.2.0: http://builds.archive.org/maven2/org/archive/heritrix/heritrix/3.2.0/
-
-
-
-Heritrix 1.14.4: http://sourceforge.net/projects/archive-crawler/files/archive-crawler%20%28heritrix%201.x%29/1.14.4/
+Heritrix 3.x [dated releases](https://github.com/internetarchive/heritrix3/releases)
 
 # License
 
@@ -39,6 +33,12 @@ For more details see https://raw.github.com/internetarchive/heritrix3/master/dis
 The latest stable builds of Heritrix can be downloaded from [http://builds.archive.org/](http://builds.archive.org/maven2/org/archive/heritrix/heritrix/).
 
 This represents the most up-to-date version of Heritrix and may include fixes for significant issues.
+
+## Periodic releases (April 2019)
+
+Periodic dated releases are available from [Github releases tab](https://github.com/internetarchive/heritrix3/releases) and Maven Central. These are tested and maintained by the UK Web Archive.
+
+# Older releases
 
 ## Heritrix 3.3.0-LBS-2016-02 (May 2016)
 
