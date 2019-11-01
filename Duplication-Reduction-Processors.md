@@ -1,4 +1,8 @@
-# URL-Agnostic Duplication Reduction
+Heritrix has two builtin deduplication strategies. In both strategies information from a previous crawl is recorded in a BDB database and referred to in subsequent crawls.
+
+# URL-Agnostic Duplication Reduction (history keyed on digest)
+
+URL-Agnostic deduplication will omit duplicate content regardless of which URL it was previously captured under. This provides the maximum storage saving but does not reduce bandwidth usage as the content is always fetched from the server and duplicates are only discarded at WARC writing time.
 
 To configure url-agnostic deduplication of identical content, add these
 toplevel beans to your crawler-beans.cxml:
@@ -38,7 +42,7 @@ warcWriter:
   </bean> 
 ```
 
-# Legacy Duplication Reduction Configuration
+# Classic Duplication Reduction (history keyed on URL)
 
 Starting in release 1.12.0, a number of Processors can cooperate to
 carry forward URI content history between crawls (see
