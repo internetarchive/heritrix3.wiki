@@ -1,8 +1,9 @@
-Heritrix has two builtin deduplication strategies. In both strategies information from a previous crawl is recorded in a BDB database and referred to in subsequent crawls.
+Heritrix has two builtin deduplication strategies (see
+`org.archive.crawler.processor.recrawl` package JavaDocs). In both strategies information from a previous crawl is recorded in a BDB database and referred to in subsequent crawls.
 
-# URL-Agnostic Duplication Reduction (history keyed on digest)
+# URL-Agnostic Duplication Reduction
 
-URL-Agnostic deduplication will omit duplicate content regardless of which URL it was previously captured under. This provides the maximum storage saving but does not reduce bandwidth usage as the content is always fetched from the server and duplicates are only discarded at WARC writing time.
+URL-Agnostic deduplication will omit duplicate content regardless of which URL it was previously captured under. It keeps a content history database keyed on digest. This provides the maximum storage saving but does not reduce bandwidth usage as the content is always fetched from the server and duplicates are only discarded at WARC writing time.
 
 To configure url-agnostic deduplication of identical content, add these
 toplevel beans to your crawler-beans.cxml:
@@ -42,16 +43,9 @@ warcWriter:
   </bean> 
 ```
 
-# Classic Duplication Reduction (history keyed on URL)
+# Classic Duplication Reduction
 
-Starting in release 1.12.0, a number of Processors can cooperate to
-carry forward URI content history between crawls (see
-`org.archive.crawler.processor.recrawl` package JavaDocs). This reduces
-the amount of duplicate material downloaded or stored in later crawls.
-See [Deduping (Duplication
-Reduction)](Deduping%20(Duplication%20Reduction)) for *H1* dedupe
-configuration details. In *H3*, use the `crawler-beans.cxml` file to
-setup deduplication add the following processors as described below.
+Heritrix's original deduplication strategy keeps content history keyed on URI. This history can be used in subsequent crawls both to omit recording duplicate content but also to avoid downloading it in the first place using conditional request headings (`If-Modified-Since` and `If-None-Match`).
 
 ## Configure persistent URI history storage
 
