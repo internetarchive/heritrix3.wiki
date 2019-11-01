@@ -45,7 +45,7 @@ warcWriter:
 
 # Classic Duplication Reduction
 
-Heritrix's original deduplication strategy keeps content history keyed on URI. This history can be used in subsequent crawls both to omit recording duplicate content but also to avoid downloading it in the first place using conditional request headings (`If-Modified-Since` and `If-None-Match`).
+Heritrix's original deduplication strategy keeps content history keyed on URL. This history can be used in subsequent crawls both to omit recording duplicate content but also to avoid downloading it in the first place using conditional request headings (`If-Modified-Since` and `If-None-Match`).
 
 ## Configure persistent URI history storage
 
