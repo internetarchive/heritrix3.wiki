@@ -1,19 +1,19 @@
 In addition to logs, the following files are generated.  Some of the
 information in them is also available in the WUI.
 
--   [surts.dump](#HeritrixOutput-surts.dump)
--   [negative-surts.dump](#HeritrixOutput-negative-surts.dump)
--   [heritrix\_out.log](#HeritrixOutput-heritrix_out.log)
--   [crawl-report.txt](#HeritrixOutput-crawl-report.txt)
--   [hosts-report.txt](#HeritrixOutput-hosts-report.txt)
--   [mimetype-report.txt](#HeritrixOutput-mimetype-report.txt)
--   [processors-report.txt](#HeritrixOutput-processors-report.txt)
--   [responsecode-report.txt](#HeritrixOutput-responsecode-report.txt)
--   [seeds-report.txt](#HeritrixOutput-seeds-report.txt)
--   [frontier-summary-report.txt](#HeritrixOutput-frontier-summary-report.txt)
--   [source-report.txt](#HeritrixOutput-source-report.txt)
--   [threads-report.txt](#HeritrixOutput-threads-report.txt)
--   [WARC files](#HeritrixOutput-WARCfiles)
+-   [surts.dump](#surtsdump)
+-   [negative-surts.dump](#negative-surtsdump)
+-   [heritrix\_out.log](#heritrix_outlog)
+-   [crawl-report.txt](#crawl-reporttxt)
+-   [hosts-report.txt](#hosts-reporttxt)
+-   [mimetype-report.txt](#mimetype-reporttxt)
+-   [processors-report.txt](#processors-reporttxt)
+-   [responsecode-report.txt](#responsecode-reporttxt)
+-   [seeds-report.txt](#seeds-reporttxt)
+-   [frontier-summary-report.txt](#frontier-summary-reporttxt)
+-   [source-report.txt](#source-reporttxt)
+-   [threads-report.txt](#threads-reporttxt)
+-   [WARC files](#warc-files)
 
 ###### surts.dump
 
