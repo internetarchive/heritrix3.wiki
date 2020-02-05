@@ -43,6 +43,17 @@ warcWriter:
   </bean> 
 ```
 
+## SHA-1 Collision Weakness
+
+By default Heritrix uses SHA-1 for digest calculations. Collision attacks against SHA-1 are [becoming more feasible](https://en.wikipedia.org/wiki/SHA-1#Birthday-Near-Collision_Attack_%E2%80%93_first_practical_chosen-prefix_attack). Anyone using URL-agnostic deduplication should consider configuring Heritrix to use stronger digest algorithm to prevent collisions being used to for cross-domain content injection:
+
+```xml
+<bean id="fetchHttp" class="org.archive.modules.fetcher.FetchHTTP">
+  ...
+  <property name="digestAlgorithm" value="sha-256" />
+</bean>
+```
+
 # Classic Duplication Reduction
 
 Heritrix's original deduplication strategy keeps content history keyed on URL. This history can be used in subsequent crawls both to omit recording duplicate content but also to avoid downloading it in the first place using conditional request headings (`If-Modified-Since` and `If-None-Match`).
