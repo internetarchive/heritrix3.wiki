@@ -156,30 +156,26 @@ especially high in Frontiers implementing "revisit" strategies.
 
 ###### Discovery Path
 
-  
-
 Each URI has a discovery path.  The path contains one character for each
-link or embed followed from the seed.
-
-  
+link or embed followed from the seed, for example "LLLE" might be an
+image on a page that's 3 links away from a seed.
 
 The character legend is as follows:
 
-  
-
 -   R - Redirect
--   E - Embed
+-   E - Embedded links necessary to render the page (such as `<img src=...>`)
 -   X - Speculative embed (aggressive JavaScript link extraction)
--   L - Link
+-   L - Link (normal navigation links like `<a href=...>`)
 -   P - Prerequisite (such as DNS lookup or robots.txt)
 -   I - As of Heritrix 3.1.  Not necessarily in the source material, but
     deduced by convention (such as /favicon.ico)
-
+-   S - Synthesized form-submit 
   
-
 The discovery path of a seed is an empty string.
 
-  
+The discovery path can be used to configure scope of a crawl using the
+HopsPathMatchesRegexDecideRule. It also appears in the crawl logs and in
+the WARC metadata records as the `hopsFromSeed` field.
 
 ###### Frontier
 
