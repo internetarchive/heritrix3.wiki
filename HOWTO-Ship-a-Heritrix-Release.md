@@ -45,6 +45,15 @@ notes' issue list from JIRA.
 
 Add acknowledgement of any new or outside contributors to this release.
 
+## Update the Change Log
+
+Update the change log via [github-changelog-generator](https://github.com/github-changelog-generator/github-changelog-generator#github-token). You'll need a suitable token, then you can use:
+
+    export CHANGELOG_GITHUB_TOKEN="«your-40-digit-github-token»"
+    github_changelog_generator -u internetarchive -p heritrix3 -t
+
+Then commit the updated `CHANGELOG.md` to the `master` branch.
+
 ## Roll to Official Release Version Numbers
 
 Make a commit to the trunk that sets the official release version number
@@ -107,13 +116,6 @@ and for releases:
 Go to <https://github.com/internetarchive/heritrix3/releases> and create a release from the release tag. Add a brief summary and include links to the `dist` TAR and ZIP files hosted on Maven Central (see e.g. <https://oss.sonatype.org/content/repositories/releases/org/archive/heritrix/heritrix/3.4.0-20190205/>).
 
 ## Announce
-
-Update the change log via [github-changelog-generator](https://github.com/github-changelog-generator/github-changelog-generator#github-token). You'll need a suitable token, then you can use:
-
-    export CHANGELOG_GITHUB_TOKEN="«your-40-digit-github-token»"
-    github_changelog_generator -u internetarchive -p heritrix3 -t
-
-Then commit the updated `CHANGELOG.md` to the `master` branch.
 
 Update the wiki release notes with the actual release date.
 
