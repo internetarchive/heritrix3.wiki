@@ -11,7 +11,7 @@ This releases [updates the Berkeley Database from a very old version 4.1.6 to ve
 
 ### Additions
 
-- ExtractorYoutubeDL enables the discovery video URLs using the external tool [youtube-dl](https://github.com/ytdl-org/youtube-dl). (nlevitt)
+- ExtractorYoutubeDL enables the discovery video URLs using the external tool [youtube-dl](https://github.com/ytdl-org/youtube-dl). [#257](https://github.com/internetarchive/heritrix3/pull/257) (nlevitt)
 - WARC writing is now configurable with its own processor chain making it easier to write extra records. [#285](https://github.com/internetarchive/heritrix3/pull/285) (nlevitt)
 - MatchesListDecideRule gained a timeoutPerRegexSeconds option to help debug runaway regular expressions. [#290](https://github.com/internetarchive/heritrix3/pull/290) (csrster)
 - Added support for forced queue assignment and parallel queues. [#286](https://github.com/internetarchive/heritrix3/pull/286) (adam-miller)
