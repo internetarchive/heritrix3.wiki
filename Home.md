@@ -34,7 +34,7 @@ The latest stable builds of Heritrix can be downloaded from [http://builds.archi
 
 This represents the most up-to-date version of Heritrix and may include fixes for significant issues.
 
-## Periodic releases (April 2019)
+## Periodic releases (March 2020)
 
 Periodic dated releases are available from [Github releases tab](https://github.com/internetarchive/heritrix3/releases) and Maven Central. These are tested and maintained by the UK Web Archive.
 
