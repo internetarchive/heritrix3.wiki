@@ -20,7 +20,7 @@ This releases [updates the Berkeley Database from a very old version 4.1.6 to ve
 ### Changes
 
 - BDB was upgrade to 7.5.11. See warning at top. [#281](https://github.com/internetarchive/heritrix3/pull/281) (anjackson)
-- Heritrix now uses Guava's bloom filter and base32 encoder. [#304](https://github.com/internetarchive/heritrix3/pull/304) (hennekey)
+- Heritrix now uses Guava's bloom filter and base32 encoder. [#300](https://github.com/internetarchive/heritrix3/pull/300), [#304](https://github.com/internetarchive/heritrix3/pull/304) (hennekey)
 
 ### Removals
 
