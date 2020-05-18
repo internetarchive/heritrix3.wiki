@@ -16,9 +16,9 @@ If you notice our crawler behaving poorly – The Internet Archive uses archive.
 
 # Downloads
 
-Heritrix 3.x [latest stable](#master-builds) development snapshot: http://builds.archive.org/maven2/org/archive/heritrix/heritrix/3.4.0-SNAPSHOT/heritrix-3.4.0-SNAPSHOT-dist.zip
+The most up to date release packages are the Heritrix 3.x [dated releases](https://github.com/internetarchive/heritrix3/releases).  These are also available on [Maven Central](https://search.maven.org/search?q=g:org.archive.heritrix).
 
-Heritrix 3.x [dated releases](https://github.com/internetarchive/heritrix3/releases)
+The Heritrix 3.x [latest stable](#master-builds) development snapshot is available here: http://builds.archive.org/maven2/org/archive/heritrix/heritrix/3.4.0-SNAPSHOT/heritrix-3.4.0-SNAPSHOT-dist.zip
 
 # License
 
