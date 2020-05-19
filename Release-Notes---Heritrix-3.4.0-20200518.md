@@ -4,8 +4,8 @@ Summary of changes since [[Release Notes - Heritrix 3.4.0-20200304]] - see the [
 
 - Add parsing for HTML tags \(data-\*\) [\#323](https://github.com/internetarchive/heritrix3/pull/323) ([clawia](https://github.com/clawia))
 - Add support for the SFTP protocol [\#320](https://github.com/internetarchive/heritrix3/pull/320) ([bnfleb](https://github.com/bnfleb))
-- Warc convention for storing ftp responses has been to use a WARC reso… [\#331](https://github.com/internetarchive/heritrix3/pull/331) ([adam-miller](https://github.com/adam-miller))
 
+*This supports archiving over SFTP, but stored as a `reponse` record rather than the `resource` record that has been more widely used in the past. The next release will resolve this as per [this pull request](https://github.com/internetarchive/heritrix3/pull/331)*.
 
 ### Changes
 
