@@ -38,9 +38,9 @@ bean-reference, or by being defined inline there.)
 
     <property name="domain" value="example.com" />
 
-    <property name="login-uri" value="http://example.com/login"/>
+    <property name="loginUri" value="http://example.com/login"/>
 
-    <property name="form-items">
+    <property name="formItems">
         <map>
             <entry key="login" value="mylogin"/>
             <entry key="password" value="mypassword"/>
