@@ -18,7 +18,7 @@ Credential:
 ``` xml
 <bean id="credentialStore"
        class="org.archive.modules.credential.CredentialStore">
- <property key="credentials">
+ <property name="credentials">
   <map>
    <entry key="formCredential" value-ref="formCredential" />
   </map>
