@@ -1,7 +1,7 @@
 Creating crawl jobs ([Creating a
-Job](https://webarchive.jira.com/wiki/display/Heritrix/Creating+a+Job))
+Job](https://github.com/internetarchive/heritrix3/wiki/Creating%20a%20Job))
 and profiles ([Creating a
-Profile](https://webarchive.jira.com/wiki/display/Heritrix/Creating+a+Profile))
+Profile](https://github.com/internetarchive/heritrix3/wiki/Creating%20a%20Profile))
 is the first step in the process of using Heritrix to crawl the Web. 
 Configuring jobs and profiles is a more complicated process.  The
 following section applies equally to configuring crawl jobs and
@@ -10,7 +10,7 @@ profiles.
 **Note**
 
 -   To edit a running crawl see [Editing a Running a
-    Job](https://webarchive.jira.com/wiki/display/Heritrix/Editing+a+Running+Job)
+    Job](https://github.com/internetarchive/heritrix3/wiki/Editing%20a%20Running%20Job)
     for more information.
 
 Configuring a job or profile involves editing the `crawler-beans.cxml`
