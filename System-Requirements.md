@@ -17,14 +17,14 @@
 <tr class="odd">
 <td><p>Linux distribution<br />
 </p></td>
-<td><p>Running Heritrix requires a Linux distribution.  Heritrix may run on other platforms, but this option is not supported.<br />
+<td><p>Running Heritrix requires a Linux distribution.  Heritrix may run on other platforms, but is not regularly tested or supported on them.<br />
 </p></td>
 </tr>
 <tr class="even">
-<td><p>Java Runtime Environment (JRE) 1.6<br />
+<td><p>Java Runtime Environment (JRE) 8 or 11<br />
 </p></td>
-<td><p>Heritrix requires JRE 1.6.  JRE 1.6 can be downloaded at: <a href="http://www.javasoft.com/">http://www.javasoft.com</a> or <a href="http://www.ibm.com/java" class="uri">http://www.ibm.com/java</a>.  Note that Java 6 update 23 and update 24 (and possibly later) cannot be used with Heritrix 3.0 or earlier due to a bug in the JRE's GZIP functionality, which Heritrix relies on to read ARCs/WARCs.  As of Hertirix 3.1, this issue is fixed.<br />
-</p></td>
+<td><p>Heritrix is tested against OpenJDK 8 and 11. Heritrix may run on newer versions of Java but is not tested or supported on them. The current version of Heritrix will not run on Java 7 or earlier versions.<p>
+We recommend using your Linux distribution's OpenJDK packages. Alternatively up to date builds of OpenJDK 8 and 11 for several platforms are available from <a href="https://adoptopenjdk.net/">AdoptOpenJDK</a>.
 </tr>
 <tr class="odd">
 <td><p>Hardware<br />
