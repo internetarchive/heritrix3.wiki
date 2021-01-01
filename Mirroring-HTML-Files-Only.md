@@ -32,8 +32,8 @@ For the NotMatchesFilePatternDecideRule set the following property
 values:
 
 1.  decision: REJECT
-2.  usePresetPattern: CUSTOM
-3.  regexp: .\*(/\|\\.html)$
+2.  usePreset: CUSTOM
+3.  regex: .\*(/\|\\.html)$
 
 Note that the regexp will accept URIs that end with a "/" as well as
 ".html."  If we don't accept the "/" character, the seed URI will be
