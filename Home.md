@@ -8,7 +8,7 @@ All topical contributions to this wiki (corrections, proposals for new features,
 
 # Webmasters!
 
-Heritrix is designed to respect the [robots.txt exclusion directives](http://www.robotstxt.org/robotstxt.html)<sup>†</sup> and [META robots tags](http://www.robotstxt.org/meta.html), and collect material at a measured, adaptive pace unlikely to disrupt normal website activity.
+Heritrix is designed to respect the [robots.txt exclusion directives](http://www.robotstxt.org/robotstxt.html)<sup>†</sup> and [META nofollow tags](http://www.robotstxt.org/meta.html), and collect material at a measured, adaptive pace unlikely to disrupt normal website activity.
 
 If you notice our crawler behaving poorly – The Internet Archive uses archive.org_bot as User Agent when crawling – please send us email at archive-crawler-agent@lists.sourceforge.net.
 
