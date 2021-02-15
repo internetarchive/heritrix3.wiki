@@ -8,11 +8,13 @@ All topical contributions to this wiki (corrections, proposals for new features,
 
 # Webmasters!
 
-Heritrix is designed to respect the robots.txt exclusion directives and META robots tags, and collect material at a measured, adaptive pace unlikely to disrupt normal website activity.
+Heritrix is designed to respect the [robots.txt exclusion directives](http://www.robotstxt.org/robotstxt.html)<sup>†</sup> and [META robots tags](http://www.robotstxt.org/meta.html), and collect material at a measured, adaptive pace unlikely to disrupt normal website activity.
 
 If you notice our crawler behaving poorly – The Internet Archive uses archive.org_bot as User Agent when crawling – please send us email at archive-crawler-agent@lists.sourceforge.net.
 
 (If you see a different User-Agent in your logs that still says 'heritrix', it may be someone else using this open-source software. In such a case, even if we can't directly change how your site is crawled, we are happy to help you interpret your logs and identify, contact, or block the source of any troublesome crawling.)
+
+<sup>†</sup> The newer wildcard extension to robots.txt is not yet supported ([feature request](https://github.com/internetarchive/heritrix3/issues/250)).
 
 # Downloads
 
