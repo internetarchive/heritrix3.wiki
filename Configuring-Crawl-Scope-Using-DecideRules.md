@@ -175,7 +175,7 @@ As of Heritrix 3.1, the &quot;surtsSource&quot; parameter may be any ReadSource,
 <td><p>This DecideRule accepts any URI whose path-from-seed ends in at least one non-navlink hop. A navlink hop is represented by an &quot;L&quot;.  Also, the number of non-navlink hops in the path-from-seed cannot exceed the configured value.</p></td>
 </tr>
 <tr class="even">
-<td><p>PrerequisiteAcceptsDecideRule</p></td>
+<td><p>PrerequisiteAcceptDecideRule</p></td>
 <td><p>This DecideRule accepts all &quot;prerequisite&quot; URIs.  Prerequisite URIs are those whose hops-path has a &quot;P&quot; in the last position.</p></td>
 </tr>
 <tr class="odd">
