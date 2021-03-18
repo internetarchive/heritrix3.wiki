@@ -32,7 +32,7 @@ public abstract class AbstractFrontier
                ApplicationListener<ApplicationEvent> {
 ```
 
-For basic crawl functionality, it is likely that any implementation will need to `implement SeedListener` (if H3 is being used to manage seeds), and `implement CrawlUriReceiver` (if the URI uniqueness is not part of the Frontier implementation).  
+For basic crawl functionality, it is likely that any implementation will need to `implement SeedListener` (if H3 is being used to manage seeds), and `implement CrawlUriReceiver` (if the URI uniqueness is not part of the Frontier implementation).  However, for a externally-managed Frontier, it would be possible to handle seeds and uniqueness entirely outside of H3 and just use H3 as a crawl pool that gets what it's told to get and writes the WARCs/logs. This depends on how crawl scope is managed (which is often handled via addional SeedListeners that are part of the Scope DecideRules).
 
 The other features would likely only be implemented if necessary. e.g. `ApplicationListener` could be used to track crawl events, and this could be use to drop/reconnect to an external database on pause/unpause (rather than the connection having to be there all the time). `HasKeyedProperties` refers to H3's 'sheets' configuration system, which allows some Frontier-level configuration to be controlled, e.g. the `ExtractorParameters` which covers things like maximum outlink extraction.
 
