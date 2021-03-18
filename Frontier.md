@@ -23,3 +23,4 @@ For more details see:
 - [[Frontier Settings]]
 - [[Frontier queue budgets]]
 - [[Heritrix BdbFrontier]] for technical details
+- [[Developing Alternative Frontier Implementations]]
