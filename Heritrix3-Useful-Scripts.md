@@ -387,20 +387,25 @@ rawOut.print(appCtx.getBean("scope").rules.get(1).surtPrefixes);
 
 ### Add cookie to running crawl
 
-``` bash
-//Groovy
-cookies = appCtx.getBean("cookieStorage").getCookiesMap();
-epochSeconds = Long.parseLong("2094586238") //Expiration in 2036
-expirationDate = (epochSeconds >= 0 ? new Date(epochSeconds * 1000) : null);
- 
-//Domain (compare with actual cookie, may be partial domain), Name, Value, Path, Expiration, isSecure (cookie only over https)
-cookie = new org.apache.commons.httpclient.Cookie("www.trivediforcongress.com", "splash","1","/",expirationDate,false); 
-//Indicates whether the cookie had a path specified in a path attribute of the Set-Cookie header
-cookie.setDomainAttributeSpecified(true);
+```groovy
+// Groovy
+cookieStore = appCtx.getBean("cookieStore");
 
-rawOut.println(cookie.getSortKey());
+// Create a new Cookie with its Name and Value
+epochSeconds = Long.parseLong("2094586238"); // Expiration in 2036
+expirationDate = (epochSeconds >= 0 ? new Date(epochSeconds * 1000) : null);
+cookie = new org.apache.http.impl.cookie.BasicClientCookie("COOKIE_NAME", "COOKIE_VALUE");
+cookie.setDomain("COOKIE_DOMAIN");
+cookie.setExpiryDate(expirationDate);
+cookie.setSecure(true);
+cookie.setPath("/");
+
 rawOut.println(cookie);
-cookies.put(cookie.getSortKey(), cookie);
+cookieStore.addCookie(cookie);
+
+// Print all cookies
+cookies = appCtx.getBean("cookieStore").getCookies().toArray();
+cookies.each{ rawOut.println("${it}\n") }
 ```
 
 ### Delete urls matching regex from frontier
