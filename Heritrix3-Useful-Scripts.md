@@ -32,8 +32,7 @@ Heritrix 3 H3 useful scripts to run in the scripting console.
 -   [Retrieving history for
     URI](#Heritrix3UsefulScripts-RetrievinghistoryforURI)
 -   [dump surts](#Heritrix3UsefulScripts-dumpsurts)
--   [Add cookie to running
-    crawl](#Heritrix3UsefulScripts-Addcookietorunningcrawl)
+-   [Add cookie to running crawl](#add-cookie-to-running-crawl)
 -   [Delete urls matching regex from
     frontier](#Heritrix3UsefulScripts-Deleteurlsmatchingregexfromfrontier)
 -   [Force a site to crawl through a
