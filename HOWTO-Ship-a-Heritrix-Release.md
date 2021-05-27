@@ -109,7 +109,7 @@ To get the change log right, we need to do it after the release so the changes g
 We can update the change log via [github-changelog-generator](https://github.com/github-changelog-generator/github-changelog-generator#github-token). You'll need a suitable token, then you can use:
 
     export CHANGELOG_GITHUB_TOKEN="«your-40-digit-github-token»"
-    github_changelog_generator -u internetarchive -p heritrix3 -t --release-branch master
+    github_changelog_generator -u internetarchive -p heritrix3 --release-branch master
 
 Then commit the updated `CHANGELOG.md` to the `master` branch.
 
