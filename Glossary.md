@@ -1,1 +1,1 @@
-[Moved to readthedocs](https://heritrix.readthedocs.io/en/latest/glossary.html)
+[Moved to Read the Docs](https://heritrix.readthedocs.io/en/latest/glossary.html)
