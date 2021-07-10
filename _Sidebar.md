@@ -1,5 +1,12 @@
 [![Heritrix](https://raw.githubusercontent.com/wiki/ato/heritrix-wiki-conversion/attachments/2800/16416894.gif)](Home)
 
+Structured Guides:
+- [Getting Started with Heritrix](https://heritrix.readthedocs.io/en/latest/getting-started.html)
+- [Operating Heritrix](https://heritrix.readthedocs.io/en/latest/operating.html)
+- [Configuring Crawl Jobs](https://heritrix.readthedocs.io/en/latest/configuring-jobs.html)
+- [REST API](https://heritrix.readthedocs.io/en/latest/api.html)
+- [Glossary](https://heritrix.readthedocs.io/en/latest/glossary.html)
+
 **[Wiki index](index)**
 
 **[FAQs](FAQs)**
@@ -38,8 +45,6 @@
   - [Only Store Successful HTML
             Pages](Only%20Store%20Successful%20HTML%20Pages)
 - [Jobs](Jobs)
-- [Job Analysis](Job%20Analysis)
-  - [Logs](Logs)
   - [Reports](Reports)
 - [Configuring Jobs and
         Profiles](Configuring%20Jobs%20and%20Profiles)
@@ -92,8 +97,6 @@
 - [Multiple Machine Crawling](Multiple%20Machine%20Crawling)
 - [Heritrix3 on Mac OS X](Heritrix3%20on%20Mac%20OS%20X)
 - [Heritrix3 on Windows](Heritrix3%20on%20Windows)
-
-**[API Guide](https://heritrix.readthedocs.io/en/latest/api.html)**
 
 **[Knowledge Base](Knowledge%20Base)**
 
