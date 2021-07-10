@@ -19,7 +19,6 @@ Structured Guides:
 - [Configuration](Heritrix%20Configuration)
 - [Running](Running%20Heritrix%203.0%20and%203.1)
 - [Web-based User Interface](Web-based%20User%20Interface)
-- [Security Considerations](Security%20Considerations)
 - [Your First Crawl](A%20Quick%20Guide%20to%20Running%20Your%20First%20Crawl%20Job)
 - [Exiting Heritrix](Exiting%20Heritrix)
 - [Editing a Running Job](Editing%20a%20Running%20Job)
@@ -45,7 +44,6 @@ Structured Guides:
   - [Only Store Successful HTML
             Pages](Only%20Store%20Successful%20HTML%20Pages)
 - [Jobs](Jobs)
-  - [Reports](Reports)
 - [Configuring Jobs and
         Profiles](Configuring%20Jobs%20and%20Profiles)
 - [Processing Chains](Processing%20Chains)
@@ -71,7 +69,6 @@ Structured Guides:
   - [Creating a Profile](Creating%20a%20Profile)
 - [Outside the User
         Interface](Outside%20the%20User%20Interface)
-  - [Crawl Recovery](Crawl%20Recovery)
   - [Duplication Reduction
             Processors](Duplication%20Reduction%20Processors)
   - [Unix Utility Scripts](Unix%20Utility%20Scripts)
@@ -82,18 +79,9 @@ Structured Guides:
             Elements](Job%20Page%20Data%20Elements)
   - [Job Page Operations](Job%20Page%20Operations)
 - [Frontier](Frontier)
-  - [Frontier Settings](Frontier%20Settings)
   - [Heritrix BdbFrontier](Heritrix%20BdbFrontier)
 - [Spring Framework](Spring%20Framework)
-- [Action Directory](Action%20Directory)
-- [Glossary](Glossary)
-- [Configuring Crawl Scope Using
-        DecideRules](Configuring%20Crawl%20Scope%20Using%20DecideRules)
 - [Whois Support](Whois%20Support)
-- [Basic Crawl Job
-        Settings](Basic%20Crawl%20Job%20Settings)
-- [Status Codes](Status%20Codes)
-- [Sheets](Sheets)
 - [Multiple Machine Crawling](Multiple%20Machine%20Crawling)
 - [Heritrix3 on Mac OS X](Heritrix3%20on%20Mac%20OS%20X)
 - [Heritrix3 on Windows](Heritrix3%20on%20Windows)
