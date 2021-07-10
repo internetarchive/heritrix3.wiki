@@ -15,7 +15,6 @@ Structured Guides:
 - [Introduction](Introduction)
 - [New Features in 3.0 and 3.1](New%20Features%20in%20Heritrix%203.0%20and%203.1)
 - [Your First Crawl](A%20Quick%20Guide%20to%20Running%20Your%20First%20Crawl%20Job)
-- [FTP Support](FTP%20Support)
 - [Checkpointing](Checkpointing)
 - [Main Console Page](Main%20Console%20Page)
   - [Main Console Data Elements and
@@ -73,7 +72,6 @@ Structured Guides:
 - [Frontier](Frontier)
   - [Heritrix BdbFrontier](Heritrix%20BdbFrontier)
 - [Spring Framework](Spring%20Framework)
-- [Whois Support](Whois%20Support)
 - [Multiple Machine Crawling](Multiple%20Machine%20Crawling)
 - [Heritrix3 on Mac OS X](Heritrix3%20on%20Mac%20OS%20X)
 - [Heritrix3 on Windows](Heritrix3%20on%20Windows)
