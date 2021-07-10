@@ -1,0 +1,1 @@
+[Moved to the Configuring Crawl Jobs guide](https://heritrix.readthedocs.io/en/latest/configuring-jobs.html#basic-job-settings)
