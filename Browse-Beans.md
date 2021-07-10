@@ -1,0 +1,1 @@
+[Moved to the configuration guide](https://heritrix.readthedocs.io/en/latest/configuring-jobs.html#browse-beans)
