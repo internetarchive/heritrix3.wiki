@@ -1,0 +1,1 @@
+[Moved to the Operating Guide](https://heritrix.readthedocs.io/en/latest/operating.html#running-heritrix)
