@@ -1,0 +1,1 @@
+[Moved to the operating guide](https://heritrix.readthedocs.io/en/latest/operating.html#crawl-recovery)
