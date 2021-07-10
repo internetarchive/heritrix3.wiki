@@ -13,21 +13,13 @@ Structured Guides:
 
 **User Guide**
 - [Introduction](Introduction)
-- [System Requirements](System%20Requirements)
 - [New Features in 3.0 and 3.1](New%20Features%20in%20Heritrix%203.0%20and%203.1)
-- [Installation](Heritrix%20Installation)
-- [Configuration](Heritrix%20Configuration)
-- [Running](Running%20Heritrix%203.0%20and%203.1)
-- [Web-based User Interface](Web-based%20User%20Interface)
 - [Your First Crawl](A%20Quick%20Guide%20to%20Running%20Your%20First%20Crawl%20Job)
-- [Exiting Heritrix](Exiting%20Heritrix)
-- [Editing a Running Job](Editing%20a%20Running%20Job)
 - [FTP Support](FTP%20Support)
 - [Checkpointing](Checkpointing)
 - [Main Console Page](Main%20Console%20Page)
   - [Main Console Data Elements and
             Operations](Main%20Console%20Data%20Elements%20and%20Operations)
-- [Browse Beans](Browse%20Beans)
 - [Profiles](Profiles)
 - [Heritrix Output](Heritrix%20Output)
 - [Common Heritrix Use
