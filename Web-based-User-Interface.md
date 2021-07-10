@@ -1,0 +1,1 @@
+[Moved to the Getting Started guide](https://heritrix.readthedocs.io/en/latest/getting-started.html#accessing-the-user-interface)
