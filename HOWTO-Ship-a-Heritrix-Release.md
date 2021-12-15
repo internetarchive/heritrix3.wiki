@@ -4,9 +4,11 @@ The Heritrix issue tracker is at: <https://github.com/internetarchive/heritrix3/
 
 The GitHub project is at: <https://github.com/internetarchive/heritrix3>
 
-The project homepage is at:<http://crawler.archive.org>
+The project homepage is at: <http://crawler.archive.org>
 
-And of course this wiki's entry page is: <https://github.com/internetarchive/heritrix3/wiki>
+The Docker Hub images are at: <https://hub.docker.com/r/iipc/heritrix>
+
+And of course, this wiki's entry page is: <https://github.com/internetarchive/heritrix3/wiki>
 
 In a release number X.Y.Z, X is the 'major' release number, Y is the
 'minor' release number, and 'Z' is the 'micro' release number. Interim releases 
@@ -53,13 +55,13 @@ notes.
 
 ## 'Smoke Test'
 
-Verify all expected artifacts (.tar.gz, .zip, -src.tar.gz, -src.zip)
+Verify all expected artifacts (`.tar.gz`, `.zip`, `-src.tar.gz`, `-src.zip`)
 were created and have their official distribution names.
 
 Download these each to a remote directory and confirm they expand
 without error and create expected directory trees.
 
-For at least the .tar.gz, launch the crawler with a webui. Connect to
+For at least the `.tar.gz`, launch the crawler with a webui. Connect to
 the webui and verify visible version identifiers are as expected.
 
 Using the default profile, configure a minimal test crawl of a
@@ -132,3 +134,12 @@ auto-generates the <http://crawler.archive.org> home page, to include a
 news item in the appropriate place announcing the latest release.
 (BROKEN NEEDS FIXING: Currently the auto-builds are not uploading the
 changed website automatically to crawler.archive.org.)
+
+## Add a Docker Hub image
+
+See [Docker](/internetarchive/heritrix3/wiki/Docker#building-images) about building current images.
+
+Build images for current release number, tag them with
+`<user>/heritrix[:<label>]` (`<user>` being `iipc`, optional `label`
+consisting of release number, `contrib` for contribution builds and
+`jre` for Java JRE), and push them to Docker Hub.
