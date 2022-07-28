@@ -103,6 +103,9 @@ and for releases:
     mvn -Possrh release:clean release:prepare
     mvn -Possrh release:perform
 
+Note that there may be problems GPG-signing things unless you set a `GPG_TTY=$(tty)` environment variable, see [this for more details](https://unix.stackexchange.com/questions/257061/gentoo-linux-gpg-encrypts-properly-a-file-passed-through-parameter-but-throws-i/257065#257065).
+
+If there is a problem, you can try `mvn release:rollback` but sometimes you'll have to delete the local tag (if it's been created) or reset our git repository.
 
 ## Update the Change Log
 
