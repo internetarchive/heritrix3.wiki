@@ -32,4 +32,5 @@ _none_
 - Fixed setting maxLogFileSize in BDBModule [\#464](https://github.com/internetarchive/heritrix3/issues/464)
 - Fixed group id is too big error when building on some systems [\#448](https://github.com/internetarchive/heritrix3/pull/448)
 - Fixed CrawlURI.hashCode() NullPointException sometimes breaking Browse Beans [\#488](https://github.com/internetarchive/heritrix3/pull/488)
-- Fixed ownership conflict over /tmp/Crashpad when running the Chrome Extractor under different users and various other stability fixes
+- Fixed ownership conflict over /tmp/Crashpad when running the Chrome Extractor under different users
+- Improved stability of Chrome Extractor on various pages
