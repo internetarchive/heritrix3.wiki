@@ -22,7 +22,7 @@ _none_
 ### Bugfixes
 
 - Fixed HTML srcset attribute only matching in lowercase [\#477](https://github.com/internetarchive/heritrix3/issues/477)
-- Sitemap links (M) are no longer treated as transclusions when limiting hops [\#469](https://github.com/internetarchive/heritrix3/issues/469)
+- Fixed sitemap links (M) being considered transclusions when limiting hops [\#469](https://github.com/internetarchive/heritrix3/issues/469)
 - Fixed "java.lang.NoClassDefFoundError: Could not initialize class org.archive.util.CLibrary" on Apple Silicon [\#467](https://github.com/internetarchive/heritrix3/issues/467)
 - Fixed Heritrix crashing on unexpected characters in the Content-Length header [\#449](https://github.com/internetarchive/heritrix3/issues/449)
 - Fixed StringIndexOutOfBoundsException on exact major Java versions like the first JDK 18 release [\#439](https://github.com/internetarchive/heritrix3/issues/439)
