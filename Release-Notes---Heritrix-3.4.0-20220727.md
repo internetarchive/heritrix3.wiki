@@ -19,7 +19,7 @@ Summary of changes since [[Release Notes - Heritrix 3.4.0-20210923]] - see the [
 ### Removals
 
 * Dependencies removed:
-  - JNA (symlink creation is now done using java.nio.Files instead)
+  - JNA (symlink creation is now done using the standard Java API)
  
 ### Bugfixes
 
