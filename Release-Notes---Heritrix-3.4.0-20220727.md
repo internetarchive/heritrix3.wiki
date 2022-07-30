@@ -11,11 +11,15 @@ Summary of changes since [[Release Notes - Heritrix 3.4.0-20210923]] - see the [
 
 ### Changes
 
-_none_
+* Dependencies updated:
+  - Spring Framework 5.3.20
+  - JSch 0.1.52
+  - gson 2.8.9
  
 ### Removals
 
-_none_
+* Dependencies removed:
+  - JNA (symlink creation is now done using java.nio.Files instead)
  
 ### Bugfixes
 
