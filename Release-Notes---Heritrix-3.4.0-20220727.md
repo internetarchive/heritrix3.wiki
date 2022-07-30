@@ -6,8 +6,8 @@ Summary of changes since [[Release Notes - Heritrix 3.4.0-20210923]] - see the [
 * [DNS over HTTPS](https://heritrix.readthedocs.io/en/latest/configuring-jobs.html#configuring-dns-over-http-doh) support
 * [SOCKS5 proxy](https://heritrix.readthedocs.io/en/latest/configuring-jobs.html#configuring-socks5-proxy) support
 * [robotsTxtOnly robots policy](https://heritrix.readthedocs.io/en/latest/configuring-jobs.html#robots-txt-honoring-policy) which obeys robots.txt rules but ignores HTML robots meta tags
-* CandidatesProcessor gained a `seedsRedirectNewSeedsAllowTLDs` option to prevent the addition of TLDs as additional seeds when a seed redirects to them [\#461](https://github.com/internetarchive/heritrix3/pull/461)
-* Configurable url-matching and extraction for sitemaps [\#441](https://github.com/internetarchive/heritrix3/pull/441)
+* CandidatesProcessor gained a `seedsRedirectNewSeedsAllowTLDs` option to disallow bare top level domains being added as additional seeds when an initial seed redirects to them [\#461](https://github.com/internetarchive/heritrix3/pull/461)
+* Configurable URL matching and extraction for sitemaps [\#441](https://github.com/internetarchive/heritrix3/pull/441)
 
 ### Changes
 
