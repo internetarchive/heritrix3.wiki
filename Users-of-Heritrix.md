@@ -1,5 +1,20 @@
 If your project, institution, or company uses Heritrix, please feel free
-to add details here.
+to add details below:
+
+If you'd like to cite Heritrix you can reference the following paper:
+
+[Mohr, G., Stack, M., Rnitovic, I., Avery, D., & Kimpton, M. (2004, July). An Introduction to Heritrix. In 4th International Web Archiving Workshop (pp. 109-115).](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.676.6877&rep=rep1&type=pdf)
+
+```bibtex
+@inproceedings{mohr2004introduction,
+  title={Introduction to heritrix},
+  author={Mohr, Gordon and Stack, Michael and Rnitovic, Igor and Avery, Dan and Kimpton, Michele},
+  booktitle={4th International Web Archiving Workshop},
+  pages={109--115},
+  year={2004},
+  organization={Citeseer}
+}
+```
 
 ## Libraries, Archives, and Memory Institutions
 
