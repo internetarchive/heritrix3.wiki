@@ -1,5 +1,5 @@
 If your project, institution, or company uses Heritrix, please feel free
-to add details below:
+to add details below.
 
 If you'd like to cite Heritrix you can reference the following paper:
 
