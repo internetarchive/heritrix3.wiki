@@ -30,15 +30,15 @@ For more details see https://raw.github.com/internetarchive/heritrix3/master/dis
 
 # Latest Releases
 
-## 'Master' builds
+## Releases
 
-The latest stable builds of Heritrix can be downloaded from [http://builds.archive.org/](http://builds.archive.org/maven2/org/archive/heritrix/heritrix/).
+Periodic dated releases are available from [Github releases tab](https://github.com/internetarchive/heritrix3/releases) and Maven Central. These are currently maintained by the National Library of Australia and previously by the UK Web Archive.
 
-This represents the most up-to-date version of Heritrix and may include fixes for significant issues.
+## Snapshot builds
 
-## Periodic releases (March 2020)
+Automated snapshot builds of the Heritrix git master branch can be downloaded from [http://builds.archive.org/](http://builds.archive.org/maven2/org/archive/heritrix/heritrix/).
 
-Periodic dated releases are available from [Github releases tab](https://github.com/internetarchive/heritrix3/releases) and Maven Central. These are tested and maintained by the UK Web Archive.
+**Outage note: Many services hosted on archive.org are currently temporarily unavailable ([details](https://github.com/internetarchive/heritrix3/issues/613))**
 
 # Older releases
 
