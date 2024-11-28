@@ -20,8 +20,6 @@ If you notice our crawler behaving poorly – The Internet Archive uses archive.
 
 The most up to date release packages are the Heritrix 3.x [dated releases](https://github.com/internetarchive/heritrix3/releases).  These are also available on [Maven Central](https://search.maven.org/search?q=g:org.archive.heritrix).
 
-The Heritrix 3.x [latest stable](#master-builds) development snapshot is available here: http://builds.archive.org/maven2/org/archive/heritrix/heritrix/3.4.0-SNAPSHOT/heritrix-3.4.0-SNAPSHOT-dist.zip
-
 # License
 
 Heritrix is free software; you can redistribute it and/or modify it under the terms of the Apache License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0. Some individual source code files are subject to or offered under other licenses.
@@ -33,12 +31,6 @@ For more details see https://raw.github.com/internetarchive/heritrix3/master/dis
 ## Releases
 
 Periodic dated releases are available from [Github releases tab](https://github.com/internetarchive/heritrix3/releases) and Maven Central. These are currently maintained by the National Library of Australia and previously by the UK Web Archive.
-
-## Snapshot builds
-
-Automated snapshot builds of the Heritrix git master branch can be downloaded from [http://builds.archive.org/](http://builds.archive.org/maven2/org/archive/heritrix/heritrix/).
-
-**Outage note: Many services hosted on archive.org are currently temporarily unavailable ([details](https://github.com/internetarchive/heritrix3/issues/613))**
 
 # Older releases
 
@@ -74,15 +66,8 @@ If you register to report/comment on JIRA issues, that same login will work for 
 
 # Documentation
 
-For starting with Heritrix3, the Heritrix 3.0 and 3.1 User Guide provides getting-started and reference information.
-
-Javadoc API documentation, which also serves as the canonical documentation for crawl operators on configuration of built-in modules:
-
-* [Heritrix 3.2.0 javadoc](http://builds.archive.org/javadoc/heritrix-3.2.0)
-* [Heritrix 3.x development snapshot javadoc](http://builds.archive.org:8080/javadoc/heritrix-3.x-snapshot)
-
-* [Heritrix 1.14.4 javadoc](http://builds.archive.org:8080/javadoc/heritrix-1.14.4)
-* [Heritrix 1.x development snapshot javadoc](http://builds.archive.org:8080/javadoc/heritrix-1.x-snapshot)
+* [Main documetation](https://heritrix.readthedocs.io/en/latest/index.html)
+* [Javadoc API documentation](https://www.javadoc.io/doc/org.archive.heritrix/heritrix-engine)
 
 The 1.x-based Heritrix User Manual covers getting started with Heritrix and many advanced topics. This User Manual is generally focused on Heritrix 1.X versions, not fully updated for 1.12/1.14 or the larger changes in 2.0/3.0, but provides a reasonable basis for getting started with Heritrix, especially 1.14.4.
 
@@ -98,15 +83,8 @@ For future documentation improvements, we have a [Documentation Wishlist](Docume
 
 Some very-old info can still be gleaned from the old wiki (http://web.archive.org/web/*/http://crawler.archive.org/cgi-bin/wiki.pl?HomePage).
 
-# Mailing lists
-
-Heritrix discussion: http://groups.yahoo.com/group/archive-crawler/
-
-Heritrix source code commits: https://lists.sourceforge.net/lists/listinfo/archive-crawler-cvs
-
 # Development
 
 As of October 2011, immediately following the 3.1.0 release, the Heritrix 3 source repository is hosted at github: https://github.com/internetarchive/heritrix3
 
 Older source code can be found in sourceforge svn: http://sourceforge.net/scm/?type=svn&group_id=73833
-Heritrix JIRA bug/feature/issue tracking: http://webarchive.jira.com/browse/HER [Note to the public: this site does not allow creation of an account with @gmail address :{]
