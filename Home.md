@@ -48,25 +48,15 @@ Heritrix 3.2.0 final release is now available. See the following Release Notes p
 
 Binary (-dist) and source (-src) distributions are available at: http://builds.archive.org/maven2/org/archive/heritrix/heritrix/3.2.0/
 
-As always, problem reports, ideas, fix/feature contributions, and other kinds of feedback are all welcome here on the list and on the project wiki and JIRA issue tracker:
-
-Heritrix Wiki: https://github.com/internetarchive/heritrix3/wiki
-
-Heritrix JIRA: http://webarchive.jira.com/browse/HER
-
 ## Heritrix 1.14.4 (May 2010)
 
 Heritrix release 1.14.4 is now available at Sourceforge: https://sourceforge.net/projects/archive-crawler/files/
 
-This is a 'micro' release with small bug fixes and improvements. Online release notes for 1.14.4 with a list of issues addressed are available at: [Release Notes - 1.14.4](https://webarchive.jira.com/wiki/display/Heritrix/Release+Notes+-+1.14.4)
-
-Project bug/issue tracking For Heritrix is in a JIRA-based system: http://webteam.archive.org/jira/browse/HER
-
-If you register to report/comment on JIRA issues, that same login will work for wiki edits and comments, and we welcome people to 'be bold' in adding/updating/improving project wiki pages.
+This is a 'micro' release with small bug fixes and improvements. Online release notes for 1.14.4 with a list of issues addressed are available at: [[Release Notes - 1.14.4]]
 
 # Documentation
 
-* [Main documetation](https://heritrix.readthedocs.io/en/latest/index.html)
+* [Heritrix 3 documetation](https://heritrix.readthedocs.io/en/latest/index.html)
 * [Javadoc API documentation](https://www.javadoc.io/doc/org.archive.heritrix/heritrix-engine)
 
 The 1.x-based Heritrix User Manual covers getting started with Heritrix and many advanced topics. This User Manual is generally focused on Heritrix 1.X versions, not fully updated for 1.12/1.14 or the larger changes in 2.0/3.0, but provides a reasonable basis for getting started with Heritrix, especially 1.14.4.
