@@ -33,13 +33,13 @@ values:
 
 1.  `decision: REJECT`
 2.  `usePreset: CUSTOM`
-3.  `regex: .\*(/\|\\.html)$`
+3.  `regex: .*(/|\.html)$`
 
 Note that the regexp will accept URIs that end with a `/` as well as
 `.html`.  If we don't accept the `/` character, the seed URI will be
 rejected.  This also allows us to accept URIs like
 http://foo.org/bar/dir/, which are likely pointing to an index.html.  A
-stricter regexp would be `.\*\\.html$`, but the seed URI must be changed
+stricter regexp would be `.*\.html$`, but the seed URI must be changed
 if this regexp is used.  Be aware that if Heritrix encounters a URI like
 http://foo.org/bar/dir where dir is a directory, the URI will be
 rejected since it is missing the terminating slash.
