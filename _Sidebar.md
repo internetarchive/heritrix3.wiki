@@ -79,7 +79,6 @@ Structured Guides:
 **[Knowledge Base](Knowledge%20Base)**
 
 - [Responsible Crawling](Responsible%20Crawling)
-- [Adding URIs mid-crawl](Adding%20URIs%20mid-crawl)
 - [Politeness parameters](Politeness%20parameters)
 - [BeanShell Script For Downloading
         Video](BeanShell%20Script%20For%20Downloading%20Video)
