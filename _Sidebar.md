@@ -139,7 +139,6 @@ Structured Guides:
   - [Conversion Tool From 1.x Settings
             (plan)](Conversion%20Tool%20From%201.x%20Settings%20(plan))
 - [Spring Crawl Configuration](Spring%20Crawl%20Configuration)
-- [Build Box](Build%20Box)
 - [Potential
         Cleanup-Refactorings](Potential%20Cleanup-Refactorings)
 - [Future Directions
