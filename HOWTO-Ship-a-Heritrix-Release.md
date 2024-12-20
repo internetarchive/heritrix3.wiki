@@ -1,5 +1,3 @@
-The continuous builds are at: <https://builds.archive.org/job/Heritrix-3/> and <https://travis-ci.org/internetarchive/heritrix3>
-
 The Heritrix issue tracker is at: <https://github.com/internetarchive/heritrix3/issues>
 
 The GitHub project is at: <https://github.com/internetarchive/heritrix3>
