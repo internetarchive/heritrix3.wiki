@@ -46,7 +46,7 @@ Source fork can be found here: https://github.com/Landsbokasafn/heritrix3/tree/L
 
 Heritrix 3.2.0 final release is now available. See the following Release Notes page on the project wiki for full details: [Release Notes - Heritrix 3.2.0](https://webarchive.jira.com/wiki/display/Heritrix/Release+Notes+-+Heritrix+3.2.0)
 
-Binary (-dist) and source (-src) distributions are available at: http://builds.archive.org/maven2/org/archive/heritrix/heritrix/3.2.0/
+Binary (-dist) and source (-src) distributions are available at: https://web.archive.org/web/20221008225024/http://builds.archive.org/maven2/org/archive/heritrix/heritrix/3.2.0/
 
 ## Heritrix 1.14.4 (May 2010)
 
