@@ -99,8 +99,9 @@ Structured Guides:
 
 **Development**
 
+- [Contributing to Heritrix](https://github.com/internetarchive/heritrix3/blob/master/CONTRIBUTING.md)
+- [Releasing Heritrix](https://github.com/internetarchive/heritrix3/blob/master/RELEASING.md)
 - [H3 Dev Notes for Crawl Operators](H3%20Dev%20Notes%20for%20Crawl%20Operators)
 - [Spring Crawl Configuration](Spring%20Crawl%20Configuration)
-- [Releasing Heritrix](https://github.com/internetarchive/heritrix3/blob/master/RELEASING.md)
 
 **[Historical Pages](Historical-Pages)**
