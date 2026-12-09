@@ -97,8 +97,6 @@ Structured Guides:
 
 **[Users of Heritrix](Users%20of%20Heritrix)**
 
-**[How To Crawl](How%20To%20Crawl)**
-
 **Development**
 
 - [H3 Dev Notes for Crawl Operators](H3%20Dev%20Notes%20for%20Crawl%20Operators)

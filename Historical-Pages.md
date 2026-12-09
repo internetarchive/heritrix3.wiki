@@ -16,6 +16,7 @@ early 3.x releases. For current documentation see the
 - [Facebook and Twitter Scroll-down](Facebook%20and%20Twitter%20Scroll-down)
 - [crawl manifest](crawl%20manifest)
 - [Unresolved Javascript Extraction Issues](Unresolved%20Javascript%20Extraction%20Issues)
+- [How To Crawl](How%20To%20Crawl)
 - [Documentation Wishlist](Documentation%20Wishlist)
 - [ARC to WARC (to ARC)](ARC%20to%20WARC%20(to%20ARC))
 - [An Introduction to Heritrix](attachments/5441/560.pdf) (PDF), on the structure and design of Heritrix

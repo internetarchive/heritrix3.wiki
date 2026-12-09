@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix. For current documentation see the [Heritrix documentation](https://heritrix.readthedocs.io/).
+
 -   [Requirements](#HowToCrawl-Requirements)
 -   [Work Area and Files](#HowToCrawl-WorkAreaandFiles)
 -   [Configuration](#HowToCrawl-Configuration)
