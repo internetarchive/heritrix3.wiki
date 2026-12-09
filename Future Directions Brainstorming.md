@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix.
+
 Some future ideas for future crawler changes.
 
 ## Processor Chains

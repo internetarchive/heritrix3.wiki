@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix.
+
 # Heritrix 3.x in Eclipse on Ubuntu
 
 Specifically Ubuntu 11.04, but should work for other versions from the

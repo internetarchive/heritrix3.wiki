@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix.
+
 (from some brainstorming of Paul, Michael Magin, Vinay, and Gordon on
 April 27th)
 

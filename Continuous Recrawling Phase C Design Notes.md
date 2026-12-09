@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix.
+
 # Phase C Design Notes: Settings & Checkpoint Updates
 
 Stage C is the implementation and testing via realistic crawling of more

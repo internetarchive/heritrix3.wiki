@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix.
+
 (We are actually really bad in this regard.)
 
 Method toString has a special role in describing objects, including in

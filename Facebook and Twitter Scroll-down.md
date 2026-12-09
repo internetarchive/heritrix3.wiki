@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix. For current documentation see the [Heritrix documentation](https://heritrix.readthedocs.io/).
+
 Configuration for capturing the stuff that gets loaded when you scroll
 past the end of the page on facebook and twitter using the new
 [ExtractorMultipleRegex](http://builds.archive.org:8080/javadoc/heritrix-3.x-snapshot/org/archive/modules/extractor/ExtractorMultipleRegex.html)

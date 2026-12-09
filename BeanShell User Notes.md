@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix. For current documentation see the [Heritrix documentation](https://heritrix.readthedocs.io/).
+
 Stack suggested that we should add to the documentation, so for now I'm
 recording my (specific) notes on using BeanShell here, and later I can
 turn this into something generic hopefully:

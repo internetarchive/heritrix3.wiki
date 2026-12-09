@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix. For current documentation see the [Heritrix documentation](https://heritrix.readthedocs.io/).
+
 There is some interest in converting material originally stored as ARC
 files into the WARC format.
 

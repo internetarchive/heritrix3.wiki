@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix.
+
 -   [Crawl Order](#ConversionToolFrom1.xSettings(plan)-CrawlOrder)
 -   [Settings](#ConversionToolFrom1.xSettings(plan)-Settings)
 -   [Crawl Scope](#ConversionToolFrom1.xSettings(plan)-CrawlScope)

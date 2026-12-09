@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix.
+
 ## specify issue, files modified, and summary
 
 -   specify related issue number and title

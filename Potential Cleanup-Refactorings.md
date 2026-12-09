@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix.
+
 ## org.archive.util org.archive.crawler.util
 
 -   merge small Util classes to fewer larger ones?

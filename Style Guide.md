@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix.
+
 This wiki section serves as the coding and interaction/UI-process style
 guide for the Heritrix project and related open source web archiving
 projects.

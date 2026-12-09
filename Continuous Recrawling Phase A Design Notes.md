@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix.
+
 # Phase A Design Notes: Settings & Checkpoint Updates
 
 We expect phase A to end in a standalone 2.2 release.

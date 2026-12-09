@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix.
+
 # Heritrix Version Numbering
 
 This reflects the version numbering convention to be used starting just

@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix.
+
 # Phase B Design Notes: URI History and Queue Updates
 
 General idea: expand core capabilities of default Frontier so that it

@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix. For current documentation see the [Heritrix documentation](https://heritrix.readthedocs.io/).
+
 Here is a Beanshell script that can be used to find video links with
 Heritrix. Currently the script only supports youtube. To make this work
 it should be added in the extraction phase of the processor chain. I

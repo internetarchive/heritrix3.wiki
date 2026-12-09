@@ -1,3 +1,1 @@
- - [Release Notes - Heritrix 3.4.0-20190207](Release%20Notes%20-%20Heritrix%203.4.0-20190207)
- - [Release Notes - Heritrix 3.2.0](Release%20Notes%20-%20Heritrix%203.2.0)
- - [Release Notes - 1.14.4](Release%20Notes%20-%201.14.4)
+See [GitHub releases](https://github.com/internetarchive/heritrix3/releases) and the [changelog](https://github.com/internetarchive/heritrix3/blob/master/CHANGELOG.md). Older releases are listed on the [Historical Pages](Historical-Pages) page.

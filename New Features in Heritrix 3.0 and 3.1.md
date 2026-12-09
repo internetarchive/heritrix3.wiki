@@ -1,3 +1,5 @@
+> **Historical page.** This page is kept for reference and is no longer maintained. It may not match current versions of Heritrix. For current documentation see the [Heritrix documentation](https://heritrix.readthedocs.io/).
+
 New features in Heritrix 3.0:
 
 1.  Ability to run multiple crawl jobs simultaneously.  The only limit
