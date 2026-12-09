@@ -12,8 +12,6 @@ Structured Guides:
 **[FAQs](FAQs)**
 
 **User Guide**
-- [Introduction](Introduction)
-- [New Features in 3.0 and 3.1](New%20Features%20in%20Heritrix%203.0%20and%203.1)
 - [Your First Crawl](A%20Quick%20Guide%20to%20Running%20Your%20First%20Crawl%20Job)
 - [Checkpointing](Checkpointing)
 - [Main Console Page](Main%20Console%20Page)
@@ -73,23 +71,13 @@ Structured Guides:
   - [Heritrix BdbFrontier](Heritrix%20BdbFrontier)
 - [Spring Framework](Spring%20Framework)
 - [Multiple Machine Crawling](Multiple%20Machine%20Crawling)
-- [Heritrix3 on Mac OS X](Heritrix3%20on%20Mac%20OS%20X)
-- [Heritrix3 on Windows](Heritrix3%20on%20Windows)
 
-**[Knowledge Base](Knowledge%20Base)**
+**Knowledge Base**
 
 - [Responsible Crawling](Responsible%20Crawling)
 - [Politeness parameters](Politeness%20parameters)
-- [BeanShell Script For Downloading
-        Video](BeanShell%20Script%20For%20Downloading%20Video)
-- [crawl manifest](crawl%20manifest)
 - [JVM Options](JVM%20Options)
 - [Frontier queue budgets](Frontier%20queue%20budgets)
-- [BeanShell User Notes](BeanShell%20User%20Notes)
-- [Facebook and Twitter
-        Scroll-down](Facebook%20and%20Twitter%20Scroll-down)
-- [Deduping (Duplication
-        Reduction)](Deduping%20(Duplication%20Reduction))
 - [Force speculative embed URIs into single
         queue.](Force%20speculative%20embed%20URIs%20into%20single%20queue.)
 - [Heritrix3 Useful Scripts](Heritrix3%20Useful%20Scripts)
@@ -98,14 +86,8 @@ Structured Guides:
 - [MatchesListRegexDecideRule vs
         NotMatchesListRegexDecideRule](MatchesListRegexDecideRule%20vs%20NotMatchesListRegexDecideRule)
 - [WARC (Web ARChive)](WARC%20(Web%20ARChive))
-  - [ARC to WARC (to ARC)](ARC%20to%20WARC%20(to%20ARC))
 - [When taking a snapshot Heritrix renames
         crawl.log](When%20taking%20a%20snapshot%20Heritrix%20renames%20crawl.log)
-- [YouTube](YouTube)
-
-**[Known Issues](Known%20Issues)**
-
-- [Unresolved Javascript Extraction Issues](Unresolved%20Javascript%20Extraction%20Issues)
 
 **[Background Reading](Background%20Reading)**
 
@@ -117,43 +99,10 @@ Structured Guides:
 
 **[How To Crawl](How%20To%20Crawl)**
 
-**[Development](Development)**
+**Development**
 
-- [H3 Dev Notes for Crawl
-        Operators](H3%20Dev%20Notes%20for%20Crawl%20Operators)
-- [Development Notes](Development%20Notes)
-  - [Continuous Recrawling
-            Overview](Continuous%20Recrawling%20Overview)
-    - [Continuous Recrawling Phase A Design
-                Notes](Continuous%20Recrawling%20Phase%20A%20Design%20Notes)
-      - [Frontier Unbundling Design
-                    Details](Frontier%20Unbundling%20Design%20Details)
-      - [Springified Heritrix Design
-                    Details](Springified%20Heritrix%20Design%20Details)
-      - [Streamlined Checkpointing Design
-                    Details](Streamlined%20Checkpointing%20Design%20Details)
-    - [Continuous Recrawling Phase B Design
-                Notes](Continuous%20Recrawling%20Phase%20B%20Design%20Notes)
-    - [Continuous Recrawling Phase C Design
-                Notes](Continuous%20Recrawling%20Phase%20C%20Design%20Notes)
-  - [Conversion Tool From 1.x Settings
-            (plan)](Conversion%20Tool%20From%201.x%20Settings%20(plan))
+- [H3 Dev Notes for Crawl Operators](H3%20Dev%20Notes%20for%20Crawl%20Operators)
 - [Spring Crawl Configuration](Spring%20Crawl%20Configuration)
-- [Potential
-        Cleanup-Refactorings](Potential%20Cleanup-Refactorings)
-- [Future Directions
-        Brainstorming](Future%20Directions%20Brainstorming)
-  - [New Settings Web UI](New%20Settings%20Web%20UI)
-- [Documentation Wishlist](Documentation%20Wishlist)
-- [Web Spam Detection for
-        Heritrix](Web%20Spam%20Detection%20for%20Heritrix)
-- [Style Guide](Style%20Guide)
-  - [Commit best practices](Commit%20best%20practices)
-  - [Issue best practices](Issue%20best%20practices)
-  - [Preserve toString()](Preserve%20toString())
-  - [Reloadable](Reloadable)
-  - [Usable in Lynx](Usable%20in%20Lynx)
-- [HOWTO Ship a Heritrix
-        Release](HOWTO%20Ship%20a%20Heritrix%20Release)
-  - [Version Numbering](Version%20Numbering)
-- [Heritrix in Eclipse](Heritrix%20in%20Eclipse)
+- [Releasing Heritrix](https://github.com/internetarchive/heritrix3/blob/master/RELEASING.md)
+
+**[Historical Pages](Historical-Pages)**

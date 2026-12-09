@@ -4,17 +4,13 @@ Heritrix is the Internet Archive's open-source, extensible, web-scale, archival-
 
 Heritrix (sometimes spelled heretrix, or misspelled or mis-said as heratrix/heritix/heretix/heratix) is an archaic word for heiress (woman who inherits). Since our crawler seeks to collect and preserve the digital artifacts of our culture for the benefit of future researchers and generations, this name seemed apt.
 
-All topical contributions to this wiki (corrections, proposals for new features, new FAQ items, etc.) are welcome! Register using the link near the top-right corner of this page. 
-
 # Webmasters!
 
-Heritrix is designed to respect the [robots.txt exclusion directives](http://www.robotstxt.org/robotstxt.html)<sup>†</sup> and [META nofollow tags](http://www.robotstxt.org/meta.html), and collect material at a measured, adaptive pace unlikely to disrupt normal website activity.
+Heritrix is designed to respect the [robots.txt exclusion directives](http://www.robotstxt.org/robotstxt.html) and [META nofollow tags](http://www.robotstxt.org/meta.html), and collect material at a measured, adaptive pace unlikely to disrupt normal website activity.
 
 If you notice our crawler behaving poorly – The Internet Archive uses archive.org_bot as User Agent when crawling – please send us email at archive-crawler-agent@lists.sourceforge.net.
 
 (If you see a different User-Agent in your logs that still says 'heritrix', it may be someone else using this open-source software. In such a case, even if we can't directly change how your site is crawled, we are happy to help you interpret your logs and identify, contact, or block the source of any troublesome crawling.)
-
-<sup>†</sup> The newer wildcard extension to robots.txt is not yet supported ([feature request](https://github.com/internetarchive/heritrix3/issues/250)).
 
 # Downloads
 
@@ -44,7 +40,7 @@ Source fork can be found here: https://github.com/Landsbokasafn/heritrix3/tree/L
 
 ## Heritrix 3.2.0 (Jan 2014)
 
-Heritrix 3.2.0 final release is now available. See the following Release Notes page on the project wiki for full details: [Release Notes - Heritrix 3.2.0](https://webarchive.jira.com/wiki/display/Heritrix/Release+Notes+-+Heritrix+3.2.0)
+Heritrix 3.2.0 final release is now available. See the following Release Notes page on the project wiki for full details: [Release Notes - Heritrix 3.2.0](Release%20Notes%20-%20Heritrix%203.2.0)
 
 Binary (-dist) and source (-src) distributions are available at: https://web.archive.org/web/20221008225024/http://builds.archive.org/maven2/org/archive/heritrix/heritrix/3.2.0/
 
@@ -56,22 +52,11 @@ This is a 'micro' release with small bug fixes and improvements. Online release 
 
 # Documentation
 
-* [Heritrix 3 documetation](https://heritrix.readthedocs.io/en/latest/index.html)
+* [Heritrix 3 documentation](https://heritrix.readthedocs.io/en/latest/index.html)
 * [Javadoc API documentation](https://www.javadoc.io/doc/org.archive.heritrix/heritrix-engine)
+* [FAQs](FAQs)
 
-The 1.x-based Heritrix User Manual covers getting started with Heritrix and many advanced topics. This User Manual is generally focused on Heritrix 1.X versions, not fully updated for 1.12/1.14 or the larger changes in 2.0/3.0, but provides a reasonable basis for getting started with Heritrix, especially 1.14.4.
-
-There is a FAQ from the 1.x era: http://archive-crawler.sourceforge.net/faq.html
-
-The [Knowledge Base](https://webarchive.jira.com/wiki/display/Heritrix/Knowledge+Base) contains topical articles documenting parts of the crawler and common problems or usage scenarios.
-
-For developers, the 1.x-based [Heritrix Developer Manual](http://crawler.archive.org/articles/developer_manual/index.html) provides a guide to extending and customizing Heritrix code for your own purposes, though of course the source code itself, which is fairly well-commented, is the best guide.
-
-For future documentation improvements, we have a [Documentation Wishlist](Documentation Wishlist).
-
-[An Introduction to Heritrix](attachments/5441/560.pdf) provides more detailed information on the structure and design of Heritrix.
-
-Some very-old info can still be gleaned from the old wiki (http://web.archive.org/web/*/http://crawler.archive.org/cgi-bin/wiki.pl?HomePage).
+Pages describing Heritrix 1.x, older 3.x releases and past design work are listed on the [Historical Pages](Historical-Pages) page.
 
 # Development
 

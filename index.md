@@ -3,6 +3,8 @@
 
 ## Available Pages:
 
+Pages kept only for reference are also listed on the [Historical Pages](Historical-Pages) page.
+
 -   [Home](Home)
     -   [FAQs](FAQs)
         -   [unexpected offsite content](unexpected%20offsite%20content)
@@ -129,7 +131,6 @@
                 Crawling](Multiple%20Machine%20Crawling)
             -   [Heritrix 3.x API Guide](Heritrix%203.x%20API%20Guide)
         -   [Heritrix3 on Mac OS X](Heritrix3%20on%20Mac%20OS%20X)
-        -   [Heritrix3 on Windows](Heritrix3%20on%20Windows)
         -   [H3 Dev Notes for Crawl
             Operators](H3%20Dev%20Notes%20for%20Crawl%20Operators)
         -   [Development Notes](Development%20Notes)
@@ -150,7 +151,7 @@
             -   [Conversion Tool From 1.x Settings
                 (plan)](Conversion%20Tool%20From%201.x%20Settings%20(plan))
         -   [Spring Crawl Configuration](Spring%20Crawl%20Configuration)
-    -   [Development](Development)
+    -   Development
         -   [Build Box](Build%20Box)
         -   [Potential
             Cleanup-Refactorings](Potential%20Cleanup-Refactorings)
@@ -170,7 +171,7 @@
             Release](HOWTO%20Ship%20a%20Heritrix%20Release)
             -   [Version Numbering](Version%20Numbering)
         -   [Heritrix in Eclipse](Heritrix%20in%20Eclipse)
-    -   [Knowledge Base](Knowledge%20Base)
+    -   Knowledge Base
         -   [Responsible Crawling](Responsible%20Crawling)
         -   [Adding URIs mid-crawl](Adding%20URIs%20mid-crawl)
         -   [Politeness parameters](Politeness%20parameters)
@@ -196,7 +197,7 @@
         -   [When taking a snapshot Heritrix renames
             crawl.log](When%20taking%20a%20snapshot%20Heritrix%20renames%20crawl.log)
         -   [YouTube](YouTube)
-    -   [Known Issues](Known%20Issues)
+    -   Known Issues
         -   [Unresolved Javascript Extraction
             Issues](Unresolved%20Javascript%20Extraction%20Issues)
     -   [Background Reading](Background%20Reading)
