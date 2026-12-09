@@ -28,10 +28,6 @@ notes](http://crawler.archive.org/articles/releasenotes/1_12_0.html).
 
 ## Changes
 
-See [Issues with 'Fix Version'
-1.12.0](Issues%20with%20'Fix%20Version'%201.12.0) for a list of all
-tracked issues targeted for 1.12.0.
-
 See [Feature Notes - 1.12.0](Feature%20Notes%20-%201.12.0) for an
 overview of the use of new features in 1.12.0.
 

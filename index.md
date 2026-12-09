@@ -24,15 +24,11 @@
         -   [Release Notes - Heritrix
             3.2.0](Release%20Notes%20-%20Heritrix%203.2.0)
         -   [Release Notes - 1.14.4](Release%20Notes%20-%201.14.4)
-    -   [Older Releases](Older%20Releases)
+    -   Older Releases
         -   [1.12.1](1.12.1)
-            -   [Issues with 'Fix Version'
-                1.12.1](Issues%20with%20'Fix%20Version'%201.12.1)
             -   [Release Notes - 1.12.1](Release%20Notes%20-%201.12.1)
         -   [1.12.0](1.12.0)
             -   [Feature Notes - 1.12.0](Feature%20Notes%20-%201.12.0)
-            -   [Issues with 'Fix Version'
-                1.12.0](Issues%20with%20'Fix%20Version'%201.12.0)
             -   [Release Notes - 1.12.0](Release%20Notes%20-%201.12.0)
         -   [Release Notes - 1.14.3](Release%20Notes%20-%201.14.3)
         -   [Release Notes - 1.14.2](Release%20Notes%20-%201.14.2)
